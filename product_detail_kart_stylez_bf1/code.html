@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="ro"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kart cu pedale Stylez BF1 - Cadru Negru | Dino Cars</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "true-black": "#000000",
+                        "on-primary-fixed-variant": "#93000b",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#ffdad6",
+                        "surface-container-high": "#e8e8ed",
+                        "inverse-on-surface": "#f0f0f6",
+                        "on-tertiary": "#ffffff",
+                        "surface-bright": "#f9f9ff",
+                        "error": "#ba1a1a",
+                        "on-primary-container": "#ffedeb",
+                        "secondary": "#5a5e6d",
+                        "surface-variant": "#e2e2e8",
+                        "on-secondary-fixed-variant": "#424655",
+                        "on-surface-variant": "#5e3f3b",
+                        "on-secondary-fixed": "#171b28",
+                        "surface-container-highest": "#e2e2e8",
+                        "error-container": "#ffdad6",
+                        "on-error": "#ffffff",
+                        "on-surface": "#1a1c20",
+                        "secondary-fixed": "#dfe2f4",
+                        "on-tertiary-fixed": "#410005",
+                        "on-primary-fixed": "#410002",
+                        "surface-container-low": "#f3f3f9",
+                        "on-tertiary-container": "#ffedec",
+                        "on-background": "#1a1c20",
+                        "primary-container": "#dd0017",
+                        "surface-dim": "#d9d9df",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#c53c3f",
+                        "secondary-fixed-dim": "#c3c6d7",
+                        "secondary-container": "#dcdff1",
+                        "on-tertiary-fixed-variant": "#8e111d",
+                        "primary": "#af0010",
+                        "surface-container": "#ededf3",
+                        "surface": "#f9f9ff",
+                        "tertiary-fixed": "#ffdad7",
+                        "surface-tint": "#c00012",
+                        "primary-fixed-dim": "#ffb4ab",
+                        "on-secondary-container": "#5e6271",
+                        "slate-gray": "#999999",
+                        "background": "#f9f9ff",
+                        "inverse-surface": "#2f3035",
+                        "tertiary": "#a32329",
+                        "off-white": "#F9F9F9",
+                        "tertiary-fixed-dim": "#ffb3af",
+                        "outline": "#936e6a",
+                        "inverse-primary": "#ffb4ab",
+                        "outline-variant": "#e8bcb7",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "section-gap": "80px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "48px",
+                        "stack-sm": "8px",
+                        "container-max": "1280px",
+                        "stack-lg": "32px",
+                        "gutter": "24px",
+                        "stack-md": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "label-caps": ["Montserrat"],
+                        "headline-sm": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "button-text": ["Montserrat"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .active-tab { border-bottom: 2px solid #af0010; color: #af0010; }
+        .sticky-cta-visible { transform: translateY(0); opacity: 1; }
+        .sticky-cta-hidden { transform: translateY(100%); opacity: 0; }
+    </style>
+</head>
+<body class="bg-off-white text-on-background font-body-md overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 left-0 w-full z-50 flex flex-col items-center bg-surface px-4 md:px-margin-desktop max-w-container-max mx-auto shadow-sm border-b border-outline-variant">
+<div class="w-full flex items-center justify-between py-4">
+<div class="flex items-center gap-stack-lg">
+<h1 class="text-headline-md font-headline-md font-bold text-primary">DINO CARS</h1>
+<nav class="hidden lg:flex gap-gutter">
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors" href="#">KARTURI</a>
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors" href="#">TRAMBULINE</a>
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors" href="#">PIESE SCHIMB</a>
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors" href="#">OFERTE</a>
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors" href="#">DEVINO DEALER</a>
+</nav>
+</div>
+<div class="flex items-center gap-gutter">
+<div class="hidden md:flex items-center bg-surface-container-low px-4 py-2 rounded-lg">
+<span class="material-symbols-outlined text-secondary mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-sm w-48 lg:w-64" placeholder="Caută kartul preferat..." type="text"/>
+</div>
+<div class="flex items-center gap-stack-md">
+<button class="p-2 hover:bg-surface-container-low transition-colors"><span class="material-symbols-outlined text-on-surface">person</span></button>
+<button class="p-2 hover:bg-surface-container-low transition-colors relative">
+<span class="material-symbols-outlined text-on-surface">shopping_cart</span>
+<span class="absolute top-0 right-0 bg-primary text-white text-[10px] w-4 h-4 flex items-center justify-center rounded-full">0</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-section-gap">
+<div class="max-w-container-max mx-auto px-4 md:px-margin-desktop">
+<!-- Breadcrumbs -->
+<nav class="flex py-stack-md text-label-caps font-label-caps text-secondary">
+<a class="hover:text-primary" href="#">Acasă</a>
+<span class="mx-2">/</span>
+<a class="hover:text-primary" href="#">Karturi cu pedale</a>
+<span class="mx-2">/</span>
+<span class="text-on-surface">Stylez BF1 - Cadru Negru</span>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start mt-stack-md">
+<!-- Product Gallery (Bento Style) -->
+<div class="lg:col-span-7 grid grid-cols-6 gap-2">
+<div class="col-span-6 bg-white border border-surface-variant p-stack-lg rounded-lg group relative overflow-hidden">
+<img class="w-full h-auto object-contain transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/AP1WRLuKlGARQZ6tQTknjJ7Db_O97wwAy2JNdV1sxw8v5I0V1UfdRdzNrbalInVmQMB9ILkgWo9fF1CoD_GdIDC-WVmmq58DzFhBwcvSe5l3OnzR_IdVhIuN_3L5eRT8AzebHe5VGACNHS4T28ihu1I9k-Ga_8wLwveS3QTs7fAC1c4P984_Nm4HIr_iZoXFJ7Loo4cMxE6oZPo0M488t54LHZRIhJ9x7RduSVr6ikY39JTDa9ZQIW-7W5Uvt0E"/>
+<div class="absolute top-4 left-4 flex flex-col gap-2">
+<span class="bg-true-black text-white px-3 py-1 text-label-caps font-label-caps rounded-lg">NEW</span>
+<span class="bg-primary text-white px-3 py-1 text-label-caps font-label-caps rounded-lg">PREMIUM</span>
+</div>
+</div>
+<div class="col-span-2 aspect-square bg-white border border-surface-variant rounded-lg flex items-center justify-center p-2 cursor-pointer hover:border-primary transition-colors">
+<div class="w-full h-full bg-contain bg-center bg-no-repeat" data-alt="Close-up technical detail of the BF1 pedal system on a Dino Cars go-kart, showcasing industrial grade steel components and precision engineering. The lighting is clean and professional, highlighting the rugged durability and high-performance quality of the German design. Vibrant red accents pop against the deep black frame." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuArwmIABLzPNRUuvgaA_bR1KIPfbnMqE8yIm-CAIwUn0cDHkaQupLDEogoh0M82KMrwj26L-4ZOrXyGBvENc3jkbUY9YApGWMyTAPm4VKP2UFWw6xZIvm5VlEhkYmYrtCk7mdegz_1SrhU9Pw5TVnt2263UcAI1jnyjlegIbPVjqGltgRm6f2StTGJmyjjDR6Bq7vmPQUI_24bzIrcNih0u88ev7FXX-hEpEe8x-V-1B_nOEw2O8wN_-C5-NsN0909pfu78VUQYX38')"></div>
+</div>
+<div class="col-span-2 aspect-square bg-white border border-surface-variant rounded-lg flex items-center justify-center p-2 cursor-pointer hover:border-primary transition-colors">
+<div class="w-full h-full bg-contain bg-center bg-no-repeat" data-alt="A side profile view of a sleek black Dino Cars go-kart seat, featuring ergonomic design and premium stitching. The background is a minimalist studio setting with soft grey shadows. The focus is on the comfort and adjustable nature of the seat, emphasizing high-end automotive-inspired luxury for active children." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDHpM8PGYtU9VyuhPuPSXGLANc_ufFZyPDNMoeOKk1HsV8OQihpKH6rFzgLpKsIL7r9RKMH5rNaG68w8o8LxfTX4j1YvAj0jCCYM4CTcSc0_iNQixT0nM7mhdQmZBKYuOU_aHAEIALLD6_pbfo_fZFKV3yvJRvt5yWj8KTrJFVRjcas1lQa3YaHvyEq8-GR1fGEOCMK4XW-MsC8JghxeLlqJpYQl-kG_kZx9XxgiEv4_Axa6Ky9R4mFjfD_m9JKrkSYjZJVv_CQObo')"></div>
+</div>
+<div class="col-span-2 aspect-square bg-white border border-surface-variant rounded-lg flex items-center justify-center p-2 cursor-pointer hover:border-primary transition-colors bg-surface-container-low flex-col">
+<span class="material-symbols-outlined text-primary mb-1">play_circle</span>
+<span class="text-[10px] font-label-caps text-secondary text-center">VEZI VIDEO</span>
+</div>
+</div>
+<!-- Product Info & Purchase -->
+<div class="lg:col-span-5 flex flex-col gap-stack-md">
+<div>
+<span class="text-label-caps font-label-caps text-primary tracking-widest">MADE IN GERMANY</span>
+<h2 class="text-headline-lg font-headline-lg text-on-surface mt-2 leading-tight">Kart cu pedale Stylez BF1 - Cadru Negru</h2>
+<div class="flex items-center mt-2 gap-2">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-body-sm text-secondary">(12 Review-uri)</span>
+</div>
+</div>
+<div class="p-6 bg-white border border-surface-variant rounded-lg flex flex-col gap-4">
+<div class="flex items-baseline gap-2">
+<span class="text-headline-lg font-headline-lg text-primary">3.295,00 Lei</span>
+<span class="text-body-sm text-secondary line-through">3.850,00 Lei</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 bg-green-500 rounded-full animate-pulse"></div>
+<span class="text-body-md font-semibold text-green-700">În Stoc</span>
+</div>
+<div class="flex flex-col gap-stack-sm">
+<label class="text-label-caps font-label-caps text-secondary">CANTITATE</label>
+<div class="flex items-center border border-outline-variant w-fit rounded-lg overflow-hidden">
+<button class="px-4 py-2 hover:bg-surface-container-low transition-colors" onclick="decrement()">-</button>
+<input class="w-12 text-center border-none focus:ring-0 font-bold" id="qty" type="number" value="1"/>
+<button class="px-4 py-2 hover:bg-surface-container-low transition-colors" onclick="increment()">+</button>
+</div>
+</div>
+<button class="w-full bg-primary text-white py-4 font-headline-sm font-bold rounded-lg hover:bg-primary-container transition-all active:scale-95 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">shopping_bag</span>
+                            ADAUGĂ ÎN COȘ
+                        </button>
+<div class="grid grid-cols-2 gap-2">
+<button class="flex items-center justify-center gap-2 border border-outline-variant py-2 text-label-caps font-label-caps hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-body-md">favorite</span> FAVORITE
+                            </button>
+<button class="flex items-center justify-center gap-2 border border-outline-variant py-2 text-label-caps font-label-caps hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-body-md">compare_arrows</span> COMPARĂ
+                            </button>
+</div>
+</div>
+<!-- Trust Badges -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="flex items-center gap-3 p-3 bg-surface-container-low rounded-lg">
+<span class="material-symbols-outlined text-primary text-3xl">local_shipping</span>
+<div>
+<p class="text-label-caps font-label-caps font-bold">LIVRARE RAPIDĂ</p>
+<p class="text-[10px] text-secondary">24-48 ore în toată țara</p>
+</div>
+</div>
+<div class="flex items-center gap-3 p-3 bg-surface-container-low rounded-lg">
+<span class="material-symbols-outlined text-primary text-3xl">assignment_return</span>
+<div>
+<p class="text-label-caps font-label-caps font-bold">30 ZILE RETUR</p>
+<p class="text-[10px] text-secondary">Banii înapoi garantat</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Technical Details & Specs Section -->
+<section class="mt-section-gap border-t border-surface-variant pt-stack-lg">
+<div class="flex flex-wrap gap-stack-lg border-b border-surface-variant mb-stack-lg">
+<button class="pb-4 text-label-caps font-label-caps active-tab" onclick="switchTab('desc')">DESCRIERE PRODUS</button>
+<button class="pb-4 text-label-caps font-label-caps text-secondary" onclick="switchTab('specs')">SPECIFICAȚII TEHNICE</button>
+<button class="pb-4 text-label-caps font-label-caps text-secondary" onclick="switchTab('rev')">RECENZII (12)</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-section-gap items-center" id="desc-tab">
+<div class="space-y-4">
+<h3 class="text-headline-md font-headline-md">Inginerie Germană de Elită</h3>
+<p class="text-body-lg text-secondary">Dino Stylez BF1 este vârful de gamă al seriei de karturi recreative, combinând un cadru robust din oțel vopsit în câmp electrostatic cu sistemul inovator de transmisie BF1.</p>
+<ul class="space-y-stack-sm">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">check_circle</span> Sistem BF1 permite mersul înainte/înapoi și frâna de picior.</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">check_circle</span> Scaun ergonomic reglabil în 6 poziții pentru copii și adulți.</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">check_circle</span> Anvelope pneumatice cu profil sport pentru aderență maximă.</li>
+</ul>
+</div>
+<div class="relative rounded-xl overflow-hidden aspect-video">
+<div class="w-full h-full bg-cover bg-center" data-alt="An action shot of the Dino Cars Stylez BF1 go-kart being driven on a paved path in a lush green park. The sun is setting, creating a warm golden glow that reflects off the sleek black frame. The composition is dynamic, suggesting speed and outdoor adventure, emphasizing the high-energy lifestyle of the brand's target audience." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAkDE0awjF63l8DCu-nEnZYoCgCygPegDVFlY_fKYR9SFzWTGjo6jaOj-Jhe4Vk-DOqI_6oALlSQcij6AgN1FJUTxuu2nm4ih-mIEWkuOgBygVc9yMsZJ1bInhHUDZPrsw9XwXinu2PRZuLJwq_RuWnMwpTIsPt6CqUFE0FyVln0sZeR1Uhb0hwo6-qD3LV_uR5xq2xcb2niT_8FrjEcvmSUepxUJHDOKAtWS2AZJNdT8CXxiZJprbiPuC9cicZTdCecvd3sE4bdt0')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-6">
+<p class="text-white font-headline-sm">Performanță pe orice teren</p>
+</div>
+</div>
+</div>
+<div class="hidden grid grid-cols-1 md:grid-cols-2 gap-gutter" id="specs-tab">
+<table class="w-full text-body-md">
+<tbody><tr class="border-b border-surface-variant">
+<td class="py-4 font-bold text-label-caps">PRODUCĂTOR</td>
+<td class="py-4 text-secondary">Dino Cars Germany</td>
+</tr>
+<tr class="border-b border-surface-variant">
+<td class="py-4 font-bold text-label-caps">TRANSMISIE</td>
+<td class="py-4 text-secondary">BF1 (Brake &amp; Freewheel)</td>
+</tr>
+<tr class="border-b border-surface-variant">
+<td class="py-4 font-bold text-label-caps">VÂRSTA RECOMANDATĂ</td>
+<td class="py-4 text-secondary">5 - 99 ani</td>
+</tr>
+</tbody></table>
+<table class="w-full text-body-md">
+<tbody><tr class="border-b border-surface-variant">
+<td class="py-4 font-bold text-label-caps">DIMENSIUNI</td>
+<td class="py-4 text-secondary">150 x 80 x 80 cm</td>
+</tr>
+<tr class="border-b border-surface-variant">
+<td class="py-4 font-bold text-label-caps">GREUTATE MAXIMĂ</td>
+<td class="py-4 text-secondary">100 kg</td>
+</tr>
+<tr class="border-b border-surface-variant">
+<td class="py-4 font-bold text-label-caps">GARANȚIE CADRU</td>
+<td class="py-4 text-secondary">5 Ani</td>
+</tr>
+</tbody></table>
+</div>
+</section>
+<!-- Customers Also Bought (Carousel/Grid) -->
+<section class="mt-section-gap">
+<div class="flex justify-between items-end mb-stack-lg">
+<div>
+<span class="text-label-caps font-label-caps text-primary">EXTENSIE EXPERIENȚĂ</span>
+<h3 class="text-headline-md font-headline-md mt-1">Clienții au mai cumpărat</h3>
+</div>
+<div class="flex gap-2">
+<button class="p-2 border border-outline-variant rounded-lg hover:bg-surface-container-low transition-all"><span class="material-symbols-outlined">chevron_left</span></button>
+<button class="p-2 border border-outline-variant rounded-lg hover:bg-surface-container-low transition-all"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<!-- Product Card 1 -->
+<div class="bg-white border border-surface-variant p-4 rounded-lg group">
+<div class="aspect-square bg-surface-container-low rounded-lg mb-4 flex items-center justify-center p-4 relative">
+<div class="w-full h-full bg-contain bg-center bg-no-repeat" data-alt="A durable yellow trailer accessory for a Dino Cars go-kart, designed with high-quality plastic and a steel frame. It is shown against a clean, professional white background. The trailer is rugged and functional, perfect for kids hauling toys or outdoor gear, highlighting the versatility of the go-kart accessories." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCO-zwFwOWAIRFfVE822UzrpFrdsbD6lk3hpgTZmdrN2EvebCncIKJsKO3Lhx_oqfGfT4bO31MXajP4ac1kpmWAD85IjcGaXe2p-hF_xMI2xtf3cE_o887vrW_vgzv4j_dS_YwZwXzSoTGCiTCcGZEFNn_nzsYLBL2VKBrFvYhD46e8fNIIvyaA_S8mRpyOHSZZ8NCZOaBL_vKS1NLOLS6AMLG0DWK77-5xWmxVpimoVqq5EtPs51p13zaVij4-VCCAos0qOuoCZhs')"></div>
+</div>
+<h4 class="text-label-caps font-label-caps text-on-surface mb-2">Remorcă Dino Dump Car</h4>
+<p class="text-headline-sm font-headline-sm text-primary">890,00 Lei</p>
+<button class="w-full mt-4 border-2 border-true-black py-2 text-label-caps font-label-caps group-hover:bg-true-black group-hover:text-white transition-all">VEZI PRODUS</button>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-white border border-surface-variant p-4 rounded-lg group">
+<div class="aspect-square bg-surface-container-low rounded-lg mb-4 flex items-center justify-center p-4">
+<div class="w-full h-full bg-contain bg-center bg-no-repeat" data-alt="A pair of high-visibility LED lights designed as an add-on for Dino Cars go-karts. The lights are shown glowing brightly in a dark setting, emphasizing safety and cool nighttime aesthetics. They feature a rugged, waterproof housing and simple mounting brackets, fitting perfectly into the technical and professional automotive design of the brand." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBvPLdi4kzu6rNdszKOIciHWHYNH1kJz4OMIgI46Z-H65tL38TS33IyT0jf56U8pwNz7AkBHhinPQt1BFK7T3oj3QlSqXCZhTVrphZuIfY_q92MomQRLNJ11bwn7rJYfLwO1P0ClxJfb6hWhdr_2eeo3i6F1EO8t-rDZ-mrB6tjrNqoCXASuJgxgSCuPLJTfzoVLWAEaF05Ho-sEw-FCcQ6Prgl_qvpPatUfnGxlm0Zl4qhuqoMirM00mdfwFgTpIKNjE2qFITiEU8')"></div>
+</div>
+<h4 class="text-label-caps font-label-caps text-on-surface mb-2">Set Faruri LED Safety</h4>
+<p class="text-headline-sm font-headline-sm text-primary">145,00 Lei</p>
+<button class="w-full mt-4 border-2 border-true-black py-2 text-label-caps font-label-caps group-hover:bg-true-black group-hover:text-white transition-all">VEZI PRODUS</button>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-white border border-surface-variant p-4 rounded-lg group">
+<div class="aspect-square bg-surface-container-low rounded-lg mb-4 flex items-center justify-center p-4">
+<div class="w-full h-full bg-contain bg-center bg-no-repeat" data-alt="An ergonomic second seat accessory for a Dino Cars go-kart, finished in matching black synthetic leather with red stitching. It is designed to mount easily behind the driver's seat. Shown in a clean studio shot, the image conveys high build quality and the social fun of riding with a friend, fitting the professional and adventurous brand identity." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD7wc8gJKBYrso9cYAtNF36Ju6Pn_ni3k-hHCTtJ1JvwEKHlHyHlBh6N7mRV2qCxWDpuqIf8gDTcBusnQFGSmuhkFS4hHbVhbUr6azh9gQF9NMRt3uCwrmM-cCDUGYx-BKMKbd7Tg4rF_b8jUFUtS8982o1qANzufMmNrLZ2tAkZl3iAPTt58WLykVx3sFvveFwasVknEbHAflPp0iR9PuyyxHi5HPHhCN-hcenkmXCu2gpGxMUp7LKYDlcDjGgAM7i6AYzBM3kJyc')"></div>
+</div>
+<h4 class="text-label-caps font-label-caps text-on-surface mb-2">Scaun Pasager Negru</h4>
+<p class="text-headline-sm font-headline-sm text-primary">340,00 Lei</p>
+<button class="w-full mt-4 border-2 border-true-black py-2 text-label-caps font-label-caps group-hover:bg-true-black group-hover:text-white transition-all">VEZI PRODUS</button>
+</div>
+<!-- Product Card 4 -->
+<div class="bg-white border border-surface-variant p-4 rounded-lg group">
+<div class="aspect-square bg-surface-container-low rounded-lg mb-4 flex items-center justify-center p-4">
+<div class="w-full h-full bg-contain bg-center bg-no-repeat" data-alt="A professional-grade sound box accessory for Dino Cars go-karts that simulates realistic engine sounds and has a working horn. The device is compact and rugged, with clear control buttons. The image is a detailed product shot on a neutral background, highlighting the interactive and high-energy fun this accessory adds to the go-kart experience." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCX2vC5gzNEoIE7YsJY4Tjtfscht9P_Y4my4AoD1a3NZKEcU5ScA2nw8NP67ErrzLXQA0dBjx_KxhmNS7Ea_hmPfnHu78MIpdX_ur8Zvko5ICbn-GrHWZgt4kmt93HjGTDebS8oA4soFgQCM5sFTvm6seFB8ARIfOSWKbd-Auvc3qQhn-MggxXuvhtcMNdxKQzfu4yhuyt7sI-tOqh7SmqoaoZf38-JrOssAuuOb_hTJgWdJFCL10ucjsR_0IyZp8dp_uS3Ulha65s')"></div>
+</div>
+<h4 class="text-label-caps font-label-caps text-on-surface mb-2">Soundbox Engine V8</h4>
+<p class="text-headline-sm font-headline-sm text-primary">225,00 Lei</p>
+<button class="w-full mt-4 border-2 border-true-black py-2 text-label-caps font-label-caps group-hover:bg-true-black group-hover:text-white transition-all">VEZI PRODUS</button>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Sticky CTA Mobile & Scroll -->
+<div class="fixed bottom-0 left-0 w-full bg-white shadow-[0_-8px_24px_rgba(0,0,0,0.06)] p-4 z-[60] flex items-center justify-between md:px-margin-desktop sticky-cta-hidden transition-all duration-300 border-t border-surface-variant" id="sticky-cta">
+<div class="flex items-center gap-4">
+<img class="w-12 h-12 object-contain hidden sm:block" src="https://lh3.googleusercontent.com/aida/AP1WRLuKlGARQZ6tQTknjJ7Db_O97wwAy2JNdV1sxw8v5I0V1UfdRdzNrbalInVmQMB9ILkgWo9fF1CoD_GdIDC-WVmmq58DzFhBwcvSe5l3OnzR_IdVhIuN_3L5eRT8AzebHe5VGACNHS4T28ihu1I9k-Ga_8wLwveS3QTs7fAC1c4P984_Nm4HIr_iZoXFJ7Loo4cMxE6oZPo0M488t54LHZRIhJ9x7RduSVr6ikY39JTDa9ZQIW-7W5Uvt0E"/>
+<div class="flex flex-col">
+<p class="text-label-caps font-label-caps text-true-black truncate max-w-[150px] md:max-w-none">Stylez BF1 - Negru</p>
+<p class="text-body-md font-bold text-primary">3.295,00 Lei</p>
+</div>
+</div>
+<button class="bg-primary text-white px-8 py-3 font-button-text rounded-lg hover:bg-primary-container transition-all active:scale-95 shadow-md">
+            ADAUGĂ ÎN COȘ
+        </button>
+</div>
+<!-- Footer -->
+<footer class="w-full py-stack-lg px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter bg-inverse-surface text-surface-variant">
+<div class="flex flex-col gap-4">
+<h5 class="text-headline-sm font-headline-sm text-surface-bright">DINO CARS</h5>
+<p class="text-body-sm opacity-80">Calitate germană garantată pentru aventuri de neuitat. Distribuitor oficial în România.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined hover:text-primary transition-colors cursor-pointer">face_nod</span>
+<span class="material-symbols-outlined hover:text-primary transition-colors cursor-pointer">camera_alt</span>
+<span class="material-symbols-outlined hover:text-primary transition-colors cursor-pointer">video_library</span>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h6 class="text-label-caps font-label-caps text-surface-bright">LINK-URI RAPIDE</h6>
+<a class="text-body-sm hover:text-primary transition-all" href="#">Despre Noi</a>
+<a class="text-body-sm hover:text-primary transition-all" href="#">Informatii Livrare</a>
+<a class="text-body-sm hover:text-primary transition-all" href="#">Politica Returnare</a>
+</div>
+<div class="flex flex-col gap-4">
+<h6 class="text-label-caps font-label-caps text-surface-bright">ASISTENȚĂ</h6>
+<a class="text-body-sm hover:text-primary transition-all" href="#">Termeni si Conditii</a>
+<a class="text-body-sm hover:text-primary transition-all" href="#">Contact</a>
+<a class="text-body-sm hover:text-primary transition-all" href="#">ANPC</a>
+</div>
+<div class="flex flex-col gap-4">
+<h6 class="text-label-caps font-label-caps text-surface-bright">NEWSLETTER</h6>
+<p class="text-body-sm opacity-80">Abonează-te pentru oferte exclusive.</p>
+<div class="flex">
+<input class="bg-white/10 border-none rounded-l-lg text-white text-body-sm px-4 w-full" placeholder="Email-ul tau" type="email"/>
+<button class="bg-primary px-4 py-2 rounded-r-lg"><span class="material-symbols-outlined">send</span></button>
+</div>
+</div>
+<div class="col-span-full border-t border-white/10 pt-stack-lg mt-stack-lg text-center text-body-sm">
+            Copyright © 2011-2022, Dino-Cars.ro. All rights reserved.
+        </div>
+</footer>
+<script>
+        function increment() {
+            const input = document.getElementById('qty');
+            input.value = parseInt(input.value) + 1;
+        }
+        function decrement() {
+            const input = document.getElementById('qty');
+            if (parseInt(input.value) > 1) {
+                input.value = parseInt(input.value) - 1;
+            }
+        }
+
+        function switchTab(tab) {
+            const desc = document.getElementById('desc-tab');
+            const specs = document.getElementById('specs-tab');
+            const btns = document.querySelectorAll('button[onclick*="switchTab"]');
+            
+            btns.forEach(btn => btn.classList.remove('active-tab', 'text-primary'));
+            btns.forEach(btn => btn.classList.add('text-secondary'));
+
+            if (tab === 'desc') {
+                desc.classList.remove('hidden');
+                desc.classList.add('grid');
+                specs.classList.add('hidden');
+                event.target.classList.add('active-tab', 'text-primary');
+            } else if (tab === 'specs') {
+                specs.classList.remove('hidden');
+                specs.classList.add('grid');
+                desc.classList.add('hidden');
+                event.target.classList.add('active-tab', 'text-primary');
+            }
+        }
+
+        // Sticky CTA Logic
+        window.addEventListener('scroll', () => {
+            const stickyCta = document.getElementById('sticky-cta');
+            if (window.scrollY > 800) {
+                stickyCta.classList.remove('sticky-cta-hidden');
+                stickyCta.classList.add('sticky-cta-visible');
+            } else {
+                stickyCta.classList.add('sticky-cta-hidden');
+                stickyCta.classList.remove('sticky-cta-visible');
+            }
+        });
+    </script>
+</body></html>

@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+
+<html lang="ro"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dino Cars Admin - Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Montserrat:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#410002",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#e8e8ed",
+                        "secondary-fixed": "#dfe2f4",
+                        "on-secondary-container": "#5e6271",
+                        "primary-fixed-dim": "#ffb4ab",
+                        "tertiary": "#a32329",
+                        "on-tertiary-fixed": "#410005",
+                        "surface-tint": "#c00012",
+                        "tertiary-container": "#c53c3f",
+                        "on-background": "#1a1c20",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#ffedeb",
+                        "primary-container": "#dd0017",
+                        "on-tertiary-fixed-variant": "#8e111d",
+                        "on-secondary-fixed-variant": "#424655",
+                        "inverse-surface": "#2f3035",
+                        "secondary-fixed-dim": "#c3c6d7",
+                        "on-surface": "#1a1c20",
+                        "off-white": "#F9F9F9",
+                        "primary": "#af0010",
+                        "background": "#f9f9ff",
+                        "on-primary-fixed-variant": "#93000b",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e2e2e8",
+                        "secondary": "#5a5e6d",
+                        "surface-container-highest": "#e2e2e8",
+                        "secondary-container": "#dcdff1",
+                        "tertiary-fixed-dim": "#ffb3af",
+                        "on-tertiary-container": "#ffedec",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f3f3f9",
+                        "outline-variant": "#e8bcb7",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#ededf3",
+                        "surface": "#f9f9ff",
+                        "inverse-primary": "#ffb4ab",
+                        "on-surface-variant": "#5e3f3b",
+                        "surface-bright": "#f9f9ff",
+                        "outline": "#936e6a",
+                        "primary-fixed": "#ffdad6",
+                        "tertiary-fixed": "#ffdad7",
+                        "surface-dim": "#d9d9df",
+                        "on-secondary-fixed": "#171b28",
+                        "slate-gray": "#999999",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f0f0f6",
+                        "on-primary": "#ffffff",
+                        "true-black": "#000000"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "stack-lg": "32px",
+                        "stack-sm": "8px",
+                        "margin-mobile": "16px",
+                        "stack-md": "16px",
+                        "gutter": "24px",
+                        "margin-desktop": "48px",
+                        "section-gap": "80px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Montserrat"],
+                        "display-hero": ["Montserrat"],
+                        "body-sm": ["Inter"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "label-caps": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Montserrat"],
+                        "headline-sm": ["Montserrat"],
+                        "button-text": ["Montserrat"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "display-hero": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "button-text": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f3f3f9; }
+        .sidebar-active { border-left: 4px solid #dd0017; background-color: #424655; }
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #999999; border-radius: 10px; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="flex min-h-screen text-on-surface">
+<!-- Sidebar -->
+<aside class="w-64 bg-inverse-surface text-surface-bright flex flex-col fixed inset-y-0 left-0 z-50">
+<div class="p-stack-lg flex items-center gap-stack-sm">
+<div class="bg-primary p-1.5 rounded">
+<span class="material-symbols-outlined text-white text-headline-sm" style="font-variation-settings: 'FILL' 1;">toys</span>
+</div>
+<h1 class="font-headline-md text-headline-md tracking-tight uppercase">DINO <span class="text-primary-container">CARS</span></h1>
+</div>
+<nav class="flex-1 mt-stack-md px-4 space-y-1">
+<a class="sidebar-active flex items-center gap-stack-md px-4 py-3 text-white transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-caps text-label-caps">Dashboard</span>
+</a>
+<a class="flex items-center gap-stack-md px-4 py-3 text-surface-variant hover:bg-on-secondary-fixed-variant transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:text-white">shopping_bag</span>
+<span class="font-label-caps text-label-caps group-hover:text-white">Orders</span>
+</a>
+<a class="flex items-center gap-stack-md px-4 py-3 text-surface-variant hover:bg-on-secondary-fixed-variant transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:text-white">precision_manufacturing</span>
+<span class="font-label-caps text-label-caps group-hover:text-white">Products</span>
+</a>
+<a class="flex items-center gap-stack-md px-4 py-3 text-surface-variant hover:bg-on-secondary-fixed-variant transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:text-white">group</span>
+<span class="font-label-caps text-label-caps group-hover:text-white">Customers</span>
+</a>
+<a class="flex items-center gap-stack-md px-4 py-3 text-surface-variant hover:bg-on-secondary-fixed-variant transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:text-white">analytics</span>
+<span class="font-label-caps text-label-caps group-hover:text-white">Analytics</span>
+</a>
+<a class="flex items-center gap-stack-md px-4 py-3 text-surface-variant hover:bg-on-secondary-fixed-variant transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:text-white">settings</span>
+<span class="font-label-caps text-label-caps group-hover:text-white">Settings</span>
+</a>
+</nav>
+<div class="p-6 border-t border-on-secondary-fixed-variant">
+<div class="flex items-center gap-stack-sm">
+<div class="w-10 h-10 bg-secondary-container rounded-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A professional studio headshot of a senior operations manager in a minimalist modern office setting. The lighting is crisp and cool, reflecting a high-end corporate atmosphere. He wears a dark charcoal shirt. The background is a blurred high-tech manufacturing floor with subtle red accents to align with the Dino Cars brand identity. Professional, clean, and reliable." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0lazi574B0-nShCoFyQgb2ut65Hjs4qQ6eO-ULswDhKCmH6DV8BJXQCnplXvAYFmkNAvUzVywH4lBgdfSIwDhBLQdtEYe1Cf_GtKC4kDnaAUVE-ACK24n8Bipuu8IDIc9VuN7Aj6wehwzqwc87wjRrlQssOn3hpXfg71aWmuxbEMqh473xWVccMdgtEa3WF_p13cFA9MFBtgMV2Wirlh6aCrOYJGfNpjbVLf5OYmDbwEIsjulDN8JTJuTlpPzfq8RPFtPw31EaYA"/>
+</div>
+<div>
+<p class="font-headline-sm text-[14px]">Andrei M.</p>
+<p class="text-label-caps text-[10px] opacity-60">Admin Role</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 ml-64 p-margin-desktop bg-surface-container-low min-h-screen">
+<!-- Header -->
+<header class="flex justify-between items-center mb-stack-lg">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-background">System Overview</h2>
+<p class="text-body-md text-secondary">Real-time performance of Dino Cars retail operations.</p>
+</div>
+<div class="flex items-center gap-stack-md">
+<button class="bg-surface-container-lowest px-4 py-2 flex items-center gap-2 border border-outline-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-body-md">calendar_today</span>
+<span class="font-button-text text-button-text">Last 30 Days</span>
+</button>
+<button class="bg-primary text-white px-6 py-2 flex items-center gap-2 hover:bg-primary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined text-body-md">download</span>
+<span class="font-button-text text-button-text">Export CSV</span>
+</button>
+</div>
+</header>
+<!-- KPI Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mb-stack-lg">
+<div class="bg-surface-container-lowest p-stack-md border border-outline-variant flex items-center gap-stack-md">
+<div class="bg-primary-container bg-opacity-10 p-3 rounded">
+<span class="material-symbols-outlined text-primary text-headline-md" style="font-variation-settings: 'FILL' 1;">payments</span>
+</div>
+<div>
+<p class="text-label-caps text-secondary uppercase">Total Sales</p>
+<p class="font-headline-md text-headline-md">142.580 RON</p>
+<p class="text-body-sm text-green-600 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">trending_up</span> +12% vs last month
+                    </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-stack-md border border-outline-variant flex items-center gap-stack-md">
+<div class="bg-secondary-container p-3 rounded">
+<span class="material-symbols-outlined text-on-secondary-container text-headline-md" style="font-variation-settings: 'FILL' 1;">shopping_cart_checkout</span>
+</div>
+<div>
+<p class="text-label-caps text-secondary uppercase">New Orders</p>
+<p class="font-headline-md text-headline-md">84</p>
+<p class="text-body-sm text-green-600 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">trending_up</span> +5 today
+                    </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-stack-md border border-outline-variant flex items-center gap-stack-md">
+<div class="bg-surface-container-high p-3 rounded">
+<span class="material-symbols-outlined text-secondary text-headline-md" style="font-variation-settings: 'FILL' 1;">person_pin_circle</span>
+</div>
+<div>
+<p class="text-label-caps text-secondary uppercase">Active Users</p>
+<p class="font-headline-md text-headline-md">1.2k</p>
+<p class="text-body-sm text-on-secondary-container flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">visibility</span> Real-time
+                    </p>
+</div>
+</div>
+<div class="bg-error-container p-stack-md border border-error border-opacity-20 flex items-center gap-stack-md">
+<div class="bg-error p-3 rounded">
+<span class="material-symbols-outlined text-white text-headline-md" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+<div>
+<p class="text-label-caps text-on-error-container uppercase">Inventory Alerts</p>
+<p class="font-headline-md text-headline-md text-error">7 Items</p>
+<p class="text-body-sm text-on-error-container opacity-80">Requires action</p>
+</div>
+</div>
+</section>
+<!-- Main Dashboard Area -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<!-- Sales Performance Chart (Placeholder UI) -->
+<div class="lg:col-span-2 bg-surface-container-lowest p-stack-lg border border-outline-variant relative overflow-hidden h-[400px]">
+<div class="flex justify-between items-center mb-stack-lg">
+<h3 class="font-headline-sm text-headline-sm">Sales Performance</h3>
+<div class="flex gap-stack-sm">
+<span class="flex items-center gap-2 text-label-caps"><span class="w-3 h-3 bg-primary rounded-full"></span> This Year</span>
+<span class="flex items-center gap-2 text-label-caps"><span class="w-3 h-3 bg-secondary-fixed-dim rounded-full"></span> Last Year</span>
+</div>
+</div>
+<div class="w-full h-full relative">
+<!-- Abstract Chart Visualizer -->
+<div class="absolute inset-0 flex items-end justify-between gap-2 pb-8">
+<div class="w-full bg-secondary-container h-[40%] rounded-t-sm opacity-20"></div>
+<div class="w-full bg-primary h-[60%] rounded-t-sm"></div>
+<div class="w-full bg-secondary-container h-[45%] rounded-t-sm opacity-20"></div>
+<div class="w-full bg-primary h-[75%] rounded-t-sm"></div>
+<div class="w-full bg-secondary-container h-[50%] rounded-t-sm opacity-20"></div>
+<div class="w-full bg-primary h-[85%] rounded-t-sm"></div>
+<div class="w-full bg-secondary-container h-[40%] rounded-t-sm opacity-20"></div>
+<div class="w-full bg-primary h-[95%] rounded-t-sm"></div>
+<div class="w-full bg-secondary-container h-[60%] rounded-t-sm opacity-20"></div>
+<div class="w-full bg-primary h-[80%] rounded-t-sm"></div>
+<div class="w-full bg-secondary-container h-[55%] rounded-t-sm opacity-20"></div>
+<div class="w-full bg-primary h-[90%] rounded-t-sm"></div>
+</div>
+<div class="absolute bottom-0 w-full flex justify-between text-label-caps text-secondary pt-2 border-t border-outline-variant">
+<span>JAN</span><span>FEB</span><span>MAR</span><span>APR</span><span>MAY</span><span>JUN</span><span>JUL</span><span>AUG</span><span>SEP</span><span>OCT</span><span>NOV</span><span>DEC</span>
+</div>
+</div>
+</div>
+<!-- Inventory Alerts Sidecard -->
+<div class="bg-surface-container-lowest p-stack-lg border border-outline-variant">
+<h3 class="font-headline-sm text-headline-sm mb-stack-lg flex items-center justify-between">
+                    Inventory Alerts
+                    <a class="text-label-caps text-primary hover:underline" href="#">See All</a>
+</h3>
+<div class="space-y-stack-md custom-scrollbar overflow-y-auto max-h-[300px]">
+<!-- Alert Item -->
+<div class="flex items-center gap-stack-md p-3 border-l-4 border-error bg-error-container bg-opacity-10">
+<div class="w-12 h-12 flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A macro studio photograph of a precision-engineered go-kart rubber tire and steel rim. The shot focuses on the tread texture and the metallic sheen of the hub. High-contrast lighting with deep shadows and vibrant red accents on the rim. Part of a spare parts inventory for Dino Cars, showcasing German engineering quality. Clean white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDmoeBDz1U40nnlBM1fEqmcEvknF5Lz8La9WI7eSkuzSXYAdNtVwP5SfgTsKiFBnrz109ComIyPir4f-xnU3i-fWgBM9s-9FB_0lDbVlLy_69lSvWGbGYyRDJxmgvnT-284mPj4VQNNbX-2qA27YObw09IVQWncBDOK62Cph4OtWSRIi6jPmPk5lWeSx5qucSWmrziiBmc9eSqgBeN-rScWHwjN49rdB7XJADqXljDxPeocYO1HH34y6azNEyZSKPqbYDnvGyQeUs"/>
+</div>
+<div class="flex-1">
+<p class="font-button-text text-body-sm">Pneu Off-Road 400x8</p>
+<p class="text-label-caps text-error">Only 2 in stock</p>
+</div>
+<button class="material-symbols-outlined text-secondary">edit</button>
+</div>
+<!-- Alert Item -->
+<div class="flex items-center gap-stack-md p-3 border-l-4 border-error bg-error-container bg-opacity-10">
+<div class="w-12 h-12 flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A professional studio photo of a red Dino Cars go-kart steering wheel with a rugged texture and a central logo. The lighting is sharp, highlighting the premium material and build quality. The steering wheel is shown from a slight angle against a clean, light grey backdrop. Minimalist and high-energy automotive design aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6Y9_3DC2HpfXo1kur9XPi4oANjuAO1cUK2M8p9hKcyn_sWlQnmcz8xlnsTU9p-U-TTUB1CDfpYq6PFbSJ9kluRMW2BhbgN6PO4S45h_3vZhAVIj_5MgYCR80lR5QbqLR0ntyTJMDTPdZ1EoJ3vD73FrZ6AmCvvN_TiVDcahGzg8JR-u-wA_Wa2D-S1Z6Int4kHJCYqx0TGEKkPSvTAPniyaDDDXOu68WAcp0YBYJ3cXIkPGjvSm4WjoN8vyA6dilKcbKhq63AjbY"/>
+</div>
+<div class="flex-1">
+<p class="font-button-text text-body-sm">Volan Sport Dino</p>
+<p class="text-label-caps text-error">Out of stock</p>
+</div>
+<button class="material-symbols-outlined text-secondary">edit</button>
+</div>
+<!-- Alert Item -->
+<div class="flex items-center gap-stack-md p-3 border-l-4 border-primary-container bg-surface-container-low">
+<div class="w-12 h-12 flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A full profile view of a high-end black and red Dino Cars go-kart for kids, designed with an aerodynamic frame and sturdy off-road tires. The kart is positioned on a clean, light-colored concrete floor with soft studio lighting that creates subtle reflections on its metallic parts. Professional commercial photography, rugged and high-quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8tdto9G8XcB-kZGi5lE0aGtULOT0QKFxIzW8IOUzNqsx_qAkSkoWMXLundGY06qajPNb-jmAzYfBdSvm2pPkHLnAa4KtaDciPxzYlVJn4XfpDFOC2eAW4M-UEA-9PxIt6wiGmHT9T8MxpJzRzvUaCr10420KmOq8lPc_FJiba3NKTgj769pTT-fIa0FqIzpx4C4OkecNrvHc3UpX4BDYwfQVr5FiFDm2edLjzOr2DGwVYDAuiki4ltT5SR5xeCy6Qm6zxPiQrzww"/>
+</div>
+<div class="flex-1">
+<p class="font-button-text text-body-sm">Kart Dino ZF Edition</p>
+<p class="text-label-caps text-primary">Low stock: 3 left</p>
+</div>
+<button class="material-symbols-outlined text-secondary">edit</button>
+</div>
+</div>
+<button class="w-full mt-stack-lg border-2 border-primary text-primary font-button-text py-3 uppercase tracking-wider hover:bg-primary hover:text-white transition-all">
+                    Order Stock Now
+                </button>
+</div>
+</div>
+<!-- Recent Orders Table -->
+<section class="mt-stack-lg bg-surface-container-lowest border border-outline-variant overflow-hidden">
+<div class="p-stack-lg border-b border-outline-variant flex justify-between items-center">
+<h3 class="font-headline-sm text-headline-sm">Recent Orders</h3>
+<div class="flex gap-stack-md">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-secondary">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container-low border-none focus:ring-2 focus:ring-primary text-body-sm w-64" placeholder="Search orders..." type="text"/>
+</div>
+<button class="p-2 bg-surface-container-low border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-high text-label-caps text-secondary">
+<th class="px-6 py-4 font-bold">Order ID</th>
+<th class="px-6 py-4 font-bold">Customer</th>
+<th class="px-6 py-4 font-bold">Date</th>
+<th class="px-6 py-4 font-bold">Product</th>
+<th class="px-6 py-4 font-bold">Total</th>
+<th class="px-6 py-4 font-bold">Status</th>
+<th class="px-6 py-4 font-bold">Action</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="px-6 py-4 font-mono text-body-sm">#ORD-2024-912</td>
+<td class="px-6 py-4">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-tertiary flex items-center justify-center text-white text-[10px] font-bold">CI</div>
+<span class="text-body-sm font-medium">Cosmin Ionescu</span>
+</div>
+</td>
+<td class="px-6 py-4 text-body-sm text-secondary">Today, 14:20</td>
+<td class="px-6 py-4 text-body-sm">Kart Dino Classic AF</td>
+<td class="px-6 py-4 text-body-sm font-bold">3.450 RON</td>
+<td class="px-6 py-4">
+<span class="px-2.5 py-1 rounded bg-green-100 text-green-700 text-label-caps">Delivered</span>
+</td>
+<td class="px-6 py-4">
+<button class="text-primary hover:text-on-primary-fixed-variant transition-colors">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="px-6 py-4 font-mono text-body-sm">#ORD-2024-911</td>
+<td class="px-6 py-4">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-secondary flex items-center justify-center text-white text-[10px] font-bold">MP</div>
+<span class="text-body-sm font-medium">Maria Popescu</span>
+</div>
+</td>
+<td class="px-6 py-4 text-body-sm text-secondary">Today, 11:05</td>
+<td class="px-6 py-4 text-body-sm">Set Roti Cross-Dino</td>
+<td class="px-6 py-4 text-body-sm font-bold">820 RON</td>
+<td class="px-6 py-4">
+<span class="px-2.5 py-1 rounded bg-blue-100 text-blue-700 text-label-caps">Processing</span>
+</td>
+<td class="px-6 py-4">
+<button class="text-primary hover:text-on-primary-fixed-variant transition-colors">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="px-6 py-4 font-mono text-body-sm">#ORD-2024-910</td>
+<td class="px-6 py-4">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white text-[10px] font-bold">RG</div>
+<span class="text-body-sm font-medium">Radu Gherman</span>
+</div>
+</td>
+<td class="px-6 py-4 text-body-sm text-secondary">Yesterday, 18:45</td>
+<td class="px-6 py-4 text-body-sm">Kart Dino Trophy BF3</td>
+<td class="px-6 py-4 text-body-sm font-bold">5.100 RON</td>
+<td class="px-6 py-4">
+<span class="px-2.5 py-1 rounded bg-orange-100 text-orange-700 text-label-caps">Shipped</span>
+</td>
+<td class="px-6 py-4">
+<button class="text-primary hover:text-on-primary-fixed-variant transition-colors">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="px-6 py-4 font-mono text-body-sm">#ORD-2024-909</td>
+<td class="px-6 py-4">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-on-secondary-fixed-variant flex items-center justify-center text-white text-[10px] font-bold">AM</div>
+<span class="text-body-sm font-medium">Ana Mureșan</span>
+</div>
+</td>
+<td class="px-6 py-4 text-body-sm text-secondary">Yesterday, 15:30</td>
+<td class="px-6 py-4 text-body-sm">Remorca Dino Black</td>
+<td class="px-6 py-4 text-body-sm font-bold">1.250 RON</td>
+<td class="px-6 py-4">
+<span class="px-2.5 py-1 rounded bg-red-100 text-red-700 text-label-caps">Cancelled</span>
+</td>
+<td class="px-6 py-4">
+<button class="text-primary hover:text-on-primary-fixed-variant transition-colors">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="p-6 border-t border-outline-variant flex justify-between items-center bg-surface-container-low">
+<span class="text-body-sm text-secondary">Showing 4 of 84 orders</span>
+<div class="flex gap-2">
+<button class="px-3 py-1 border border-outline-variant hover:bg-surface-container-lowest text-label-caps transition-colors">Prev</button>
+<button class="px-3 py-1 border border-outline-variant bg-primary text-white text-label-caps">1</button>
+<button class="px-3 py-1 border border-outline-variant hover:bg-surface-container-lowest text-label-caps transition-colors">2</button>
+<button class="px-3 py-1 border border-outline-variant hover:bg-surface-container-lowest text-label-caps transition-colors">Next</button>
+</div>
+</div>
+</section>
+</main>
+<script>
+        // Micro-interactions and charts visual effects
+        document.querySelectorAll('aside nav a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                document.querySelectorAll('aside nav a').forEach(l => l.classList.remove('sidebar-active', 'text-white'));
+                document.querySelectorAll('aside nav a').forEach(l => {
+                    l.classList.add('text-surface-variant');
+                    l.querySelector('span:first-child').classList.remove('text-white');
+                });
+                
+                this.classList.add('sidebar-active', 'text-white');
+                this.classList.remove('text-surface-variant');
+                this.querySelector('span:first-child').classList.add('text-white');
+            });
+        });
+
+        // Simulating chart hover effects
+        const bars = document.querySelectorAll('.bg-primary');
+        bars.forEach(bar => {
+            bar.addEventListener('mouseenter', () => {
+                bar.style.filter = 'brightness(1.2)';
+                bar.style.transition = 'all 0.3s ease';
+            });
+            bar.addEventListener('mouseleave', () => {
+                bar.style.filter = 'brightness(1)';
+            });
+        });
+    </script>
+</body></html>

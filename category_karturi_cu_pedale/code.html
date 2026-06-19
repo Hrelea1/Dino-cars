@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+
+<html lang="ro"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Karturi | Dino Cars - Engineering Aventura</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "true-black": "#000000",
+                    "on-primary-fixed-variant": "#93000b",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed": "#ffdad6",
+                    "surface-container-high": "#e8e8ed",
+                    "inverse-on-surface": "#f0f0f6",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#f9f9ff",
+                    "error": "#ba1a1a",
+                    "on-primary-container": "#ffedeb",
+                    "secondary": "#5a5e6d",
+                    "surface-variant": "#e2e2e8",
+                    "on-secondary-fixed-variant": "#424655",
+                    "on-surface-variant": "#5e3f3b",
+                    "on-secondary-fixed": "#171b28",
+                    "surface-container-highest": "#e2e2e8",
+                    "error-container": "#ffdad6",
+                    "on-error": "#ffffff",
+                    "on-surface": "#1a1c20",
+                    "secondary-fixed": "#dfe2f4",
+                    "on-tertiary-fixed": "#410005",
+                    "on-primary-fixed": "#410002",
+                    "surface-container-low": "#f3f3f9",
+                    "on-tertiary-container": "#ffedec",
+                    "on-background": "#1a1c20",
+                    "primary-container": "#dd0017",
+                    "surface-dim": "#d9d9df",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#c53c3f",
+                    "secondary-fixed-dim": "#c3c6d7",
+                    "secondary-container": "#dcdff1",
+                    "on-tertiary-fixed-variant": "#8e111d",
+                    "primary": "#af0010",
+                    "surface-container": "#ededf3",
+                    "surface": "#f9f9ff",
+                    "tertiary-fixed": "#ffdad7",
+                    "surface-tint": "#c00012",
+                    "primary-fixed-dim": "#ffb4ab",
+                    "on-secondary-container": "#5e6271",
+                    "slate-gray": "#999999",
+                    "background": "#f9f9ff",
+                    "inverse-surface": "#2f3035",
+                    "tertiary": "#a32329",
+                    "off-white": "#F9F9F9",
+                    "tertiary-fixed-dim": "#ffb3af",
+                    "outline": "#936e6a",
+                    "inverse-primary": "#ffb4ab",
+                    "outline-variant": "#e8bcb7",
+                    "on-primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "section-gap": "80px",
+                    "margin-mobile": "16px",
+                    "margin-desktop": "48px",
+                    "stack-sm": "8px",
+                    "container-max": "1280px",
+                    "stack-lg": "32px",
+                    "gutter": "24px",
+                    "stack-md": "16px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Montserrat"],
+                    "body-md": ["Inter"],
+                    "headline-lg": ["Montserrat"],
+                    "body-sm": ["Inter"],
+                    "display-hero": ["Montserrat"],
+                    "label-caps": ["Montserrat"],
+                    "body-lg": ["Inter"],
+                    "headline-sm": ["Montserrat"],
+                    "headline-md": ["Montserrat"],
+                    "button-text": ["Montserrat"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "display-hero": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "button-text": ["16px", {"lineHeight": "24px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 600, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        .filter-panel {
+            scrollbar-width: thin;
+            scrollbar-color: #af0010 transparent;
+        }
+        .product-card-hover {
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .product-card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 w-full z-50 flex flex-col items-center bg-surface px-4 md:px-margin-desktop max-w-container-max mx-auto shadow-sm border-b border-outline-variant">
+<div class="w-full flex items-center justify-between h-20">
+<!-- Brand Logo -->
+<div class="text-headline-md font-headline-md font-bold text-primary">Dino Cars</div>
+<!-- Desktop Navigation Links -->
+<div class="hidden lg:flex items-center space-x-8 h-full">
+<a class="text-label-caps font-label-caps text-primary border-b-2 border-primary font-semibold h-full flex items-center" href="#">KARTURI</a>
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary h-full flex items-center transition-colors duration-200" href="#">TRAMBULINE</a>
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary h-full flex items-center transition-colors duration-200" href="#">PIESE SCHIMB</a>
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary h-full flex items-center transition-colors duration-200" href="#">OFERTE</a>
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary h-full flex items-center transition-colors duration-200" href="#">DEVINO DEALER</a>
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary h-full flex items-center transition-colors duration-200" href="#">CATALOG</a>
+</div>
+<!-- Utility Icons -->
+<div class="flex items-center space-x-6">
+<button class="material-symbols-outlined text-on-background hover:text-primary transition-colors">person</button>
+<div class="relative">
+<button class="material-symbols-outlined text-on-background hover:text-primary transition-colors">shopping_cart</button>
+<span class="absolute -top-2 -right-2 bg-primary text-white text-[10px] w-5 h-5 rounded-full flex items-center justify-center font-bold">2</span>
+</div>
+<button class="lg:hidden material-symbols-outlined text-on-background">menu</button>
+</div>
+</div>
+</nav>
+<main class="pt-24 pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Category Header -->
+<header class="mb-stack-lg">
+<nav class="flex text-label-caps font-label-caps text-secondary mb-4 space-x-2">
+<a class="hover:text-primary" href="#">ACASA</a>
+<span>/</span>
+<span class="text-on-surface">KARTURI</span>
+</nav>
+<h1 class="text-headline-lg font-headline-lg text-on-surface">KARTURI DINO CARS</h1>
+<p class="mt-4 text-body-lg text-secondary max-w-3xl">
+                Descoperă gama noastră completă de karturi cu pedale, proiectate în Germania pentru durabilitate maximă și distracție fără limite. De la modele pentru copii de 3 ani până la karturi profesionale pentru adulți.
+            </p>
+</header>
+<div class="flex flex-col lg:flex-row gap-gutter">
+<!-- Filters Sidebar -->
+<aside class="w-full lg:w-72 flex-shrink-0">
+<div class="bg-surface border border-outline-variant p-6 sticky top-24">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-headline-sm font-headline-sm">FILTRE</h2>
+<button class="text-label-caps font-label-caps text-primary hover:underline">RESET</button>
+</div>
+<!-- Age Group -->
+<div class="mb-8">
+<h3 class="text-label-caps font-label-caps text-on-surface mb-4">GRUPA DE VARSTA</h3>
+<div class="space-y-3">
+<label class="flex items-center group cursor-pointer">
+<input class="w-5 h-5 border-2 border-outline rounded-sm checked:bg-primary checked:border-primary focus:ring-0 transition-all" type="checkbox"/>
+<span class="ml-3 text-body-md text-secondary group-hover:text-on-surface">Kids (3-6 ani)</span>
+</label>
+<label class="flex items-center group cursor-pointer">
+<input class="w-5 h-5 border-2 border-outline rounded-sm checked:bg-primary checked:border-primary focus:ring-0 transition-all" type="checkbox"/>
+<span class="ml-3 text-body-md text-secondary group-hover:text-on-surface">Junior (5-12 ani)</span>
+</label>
+<label class="flex items-center group cursor-pointer">
+<input checked="" class="w-5 h-5 border-2 border-outline rounded-sm checked:bg-primary checked:border-primary focus:ring-0 transition-all" type="checkbox"/>
+<span class="ml-3 text-body-md text-on-surface font-medium">Sport (5-99 ani)</span>
+</label>
+</div>
+</div>
+<!-- Drive System -->
+<div class="mb-8">
+<h3 class="text-label-caps font-label-caps text-on-surface mb-4">SISTEM TRACTIUNE</h3>
+<div class="space-y-3">
+<label class="flex items-center group cursor-pointer">
+<input class="w-5 h-5 border-2 border-outline rounded-sm checked:bg-primary checked:border-primary focus:ring-0 transition-all" type="checkbox"/>
+<span class="ml-3 text-body-md text-secondary group-hover:text-on-surface">F - Freewheel</span>
+</label>
+<label class="flex items-center group cursor-pointer">
+<input class="w-5 h-5 border-2 border-outline rounded-sm checked:bg-primary checked:border-primary focus:ring-0 transition-all" type="checkbox"/>
+<span class="ml-3 text-body-md text-secondary group-hover:text-on-surface">BF1 - Backpedal Brake</span>
+</label>
+<label class="flex items-center group cursor-pointer">
+<input class="w-5 h-5 border-2 border-outline rounded-sm checked:bg-primary checked:border-primary focus:ring-0 transition-all" type="checkbox"/>
+<span class="ml-3 text-body-md text-secondary group-hover:text-on-surface">BF3 - 3 Speed Gears</span>
+</label>
+</div>
+</div>
+<!-- Price Range -->
+<div class="mb-6">
+<h3 class="text-label-caps font-label-caps text-on-surface mb-4">PRET (RON)</h3>
+<div class="flex items-center gap-2">
+<input class="w-full bg-surface-container-low border-none p-3 text-body-sm focus:ring-2 focus:ring-primary" placeholder="Min" type="number"/>
+<div class="w-4 h-px bg-outline"></div>
+<input class="w-full bg-surface-container-low border-none p-3 text-body-sm focus:ring-2 focus:ring-primary" placeholder="Max" type="number"/>
+</div>
+</div>
+<button class="w-full bg-true-black text-white py-4 font-button-text uppercase tracking-wider hover:bg-primary transition-colors">
+                        APLICA FILTRE
+                    </button>
+</div>
+</aside>
+<!-- Product Grid -->
+<section class="flex-grow">
+<!-- Grid Controls -->
+<div class="flex items-center justify-between mb-8 bg-surface p-4 border border-outline-variant">
+<p class="text-body-sm text-secondary"><span class="font-bold text-on-surface">24</span> de produse gasite</p>
+<div class="flex items-center space-x-4">
+<span class="text-label-caps font-label-caps text-secondary hidden md:block">SORTEAZA DUPA:</span>
+<select class="bg-transparent border-none text-body-sm font-medium focus:ring-0 cursor-pointer">
+<option>Cele mai noi</option>
+<option>Pret crescator</option>
+<option>Pret descrescator</option>
+<option>Popularitate</option>
+</select>
+</div>
+</div>
+<!-- Products -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-gutter">
+<!-- Product Card 1 -->
+<div class="product-card-hover group bg-white border border-outline-variant flex flex-col">
+<div class="relative bg-surface-container-low aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-contain p-8 group-hover:scale-105 transition-transform duration-500" data-alt="A rugged professional Dino Cars go-kart in vibrant red and black, parked on a clean studio white floor with soft directional lighting. The kart features large pneumatic off-road tires, a reinforced steel frame, and a high-performance steering wheel. The style is modern corporate photography, highlighting technical precision and German engineering quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTgdXycg0GZg8fYarhDOR85AVRzZpDRYuDjwvW90Xw1RAdtguY1WhFSi1WVzzs_2sGfZd_-4yabAUdVNuH-rnnY9pb1LX9t_2gDDY4sZ9d5YR1QfPkMu9D_a59HNOxBvzj1nyHqxLU4EHAQkUNC2AHhiA4Nl3qIfv-lD7jex13qUhbuews9pGXvFTFsrqZsos413_ElQokJHIvKXB76NawNAdaEc3l8qIO3-01fNEnfryfUuOe7cURcRUjPi6jwYuH08UsX4yfUrA"/>
+<div class="absolute top-4 left-4 bg-primary text-white text-label-caps font-label-caps px-3 py-1">BEST SELLER</div>
+<div class="absolute top-4 right-4 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-10 h-10 bg-white shadow-md rounded-full flex items-center justify-center hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="w-10 h-10 bg-white shadow-md rounded-full flex items-center justify-center hover:text-primary transition-colors">
+<span class="material-symbols-outlined">compare_arrows</span>
+</button>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<span class="text-label-caps font-label-caps text-slate-gray mb-1">SERIA SPORT</span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface mb-2">DINO SPORT BF1 RED</h3>
+<div class="flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-body-sm text-secondary ml-2">(12 review-uri)</span>
+</div>
+<div class="mt-auto">
+<div class="text-headline-md font-headline-md text-primary mb-4">2.450 RON</div>
+<button class="w-full bg-primary text-white py-4 font-button-text flex items-center justify-center gap-2 hover:bg-true-black transition-colors group/btn">
+<span class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform">shopping_cart</span>
+                                    ADAUGA IN COS
+                                </button>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="product-card-hover group bg-white border border-outline-variant flex flex-col">
+<div class="relative bg-surface-container-low aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-contain p-8 group-hover:scale-105 transition-transform duration-500" data-alt="A sleek black Dino Cars go-kart with yellow accents, designed for speed and agility. Shot in a high-contrast minimalist studio environment. The image emphasizes the aerodynamic lines and the heavy-duty drive chain system. Professional lighting creates sharp highlights on the metallic surfaces against a neutral gray background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2gCIBCTYGASA-MNoWQy1azZmHvtkHHq1M4dUirxGteZ09CVAKddrzRQXMUBJ9HngLzTZUSEcTU5Cx65XWbDmV79wuOvZ3YwQ00dtc8KJ6GnIp1YKGMasNph-Imu1ZXDgPBjXb_SW9nq2-Rqdy6C5P0z9XAaAwhpfo4FldGKD8591Gl6bbgILa8owutSenB1SJ6acR1rZdaeoHzsIeVBN_m3mgouGqU_3qpDcBrufH1dzXbpJon9OCXOQ0mcBQ4crfBVwVJg-3LXU"/>
+<div class="absolute top-4 left-4 bg-true-black text-white text-label-caps font-label-caps px-3 py-1">NOU</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<span class="text-label-caps font-label-caps text-slate-gray mb-1">SERIA SPEEDWAY</span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface mb-2">DINO SPEEDWAY BF3</h3>
+<div class="flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-slate-gray text-sm">star</span>
+<span class="text-body-sm text-secondary ml-2">(8 review-uri)</span>
+</div>
+<div class="mt-auto">
+<div class="text-headline-md font-headline-md text-primary mb-4">3.120 RON</div>
+<button class="w-full bg-primary text-white py-4 font-button-text flex items-center justify-center gap-2 hover:bg-true-black transition-colors group/btn">
+<span class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform">shopping_cart</span>
+                                    ADAUGA IN COS
+                                </button>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="product-card-hover group bg-white border border-outline-variant flex flex-col">
+<div class="relative bg-surface-container-low aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-contain p-8 group-hover:scale-105 transition-transform duration-500" data-alt="A heavy-duty green off-road go-kart from Dino Cars, featuring massive treaded tires and a roll bar. The lighting is dramatic and moody, emphasizing the rugged construction and industrial aesthetic. The kart is positioned diagonally to showcase its size and stability. High-resolution textures show the premium powder-coated finish." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrRQowad0N5W6zipCG4wkeBxTmLrNxLvkJZXHlTAWDubuLkB1slw5vfdXBUB5ZWxMLZWwF7FRMuaO96bQcAKZLqdADRCh-WNkItnl7_oiSjpFrV5XDfLFr9h8zLhMgHbYPqs8HekqIszpmWtlQuYBa8lmxE3fK0IKnRSRzEVvg_ijII6XbXrUfSq5tt7e7hTke68wY_vfuJd1OP4YlQJn3CcaSJdX-mqvpi-e0jDb8MsMMgZA6hxHLcU5kgQKFaWeXN_-M-vNyYrw"/>
+<div class="absolute top-4 left-4 bg-primary text-white text-label-caps font-label-caps px-3 py-1">-15% REDUCERE</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<span class="text-label-caps font-label-caps text-slate-gray mb-1">SERIA OFF-ROAD</span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface mb-2">DINO HUNTER BF1</h3>
+<div class="flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-body-sm text-secondary ml-2">(15 review-uri)</span>
+</div>
+<div class="mt-auto">
+<div class="flex items-center gap-3 mb-4">
+<span class="text-headline-md font-headline-md text-primary">2.890 RON</span>
+<span class="text-body-md text-slate-gray line-through">3.400 RON</span>
+</div>
+<button class="w-full bg-primary text-white py-4 font-button-text flex items-center justify-center gap-2 hover:bg-true-black transition-colors group/btn">
+<span class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform">shopping_cart</span>
+                                    ADAUGA IN COS
+                                </button>
+</div>
+</div>
+</div>
+<!-- Additional Product Cards as needed for grid demonstration -->
+<!-- Product Card 4 -->
+<div class="product-card-hover group bg-white border border-outline-variant flex flex-col">
+<div class="relative bg-surface-container-low aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-contain p-8 group-hover:scale-105 transition-transform duration-500" data-alt="A compact and bright orange go-kart designed for younger children. The design is simplified but retains the rugged industrial look of Dino Cars. Studio lighting is bright and cheerful, reflecting the target age group while maintaining the premium engineering aesthetic. The tires are slick and perfectly rounded for paved surfaces." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbXiU-Ok1uKnwzHjQkMuWvQ7s895znK7Kbc_wkCIgAUXT9q9DlprOIviCMNn8TEnSyk5X7wQohnu5IHOj12gaFIDv5qPE1UfH2NTARHb50NaDTbez-9w7pNOwf-H5mStbhcI5j2P1sZd6mwAZjeVBn81dExD6CsAPY_E-Md_NX82BzbeStGPwY9MY6hN2QJp3YPYsesoTZJPiguMd-KxZCNcsW2jqBsqn-AEl_8GcoEZXuZip7SlQeg_EcFLdL4t7K9pjqNSakiMg"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<span class="text-label-caps font-label-caps text-slate-gray mb-1">SERIA JUNIOR</span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface mb-2">DINO JUNIOR ORANGE</h3>
+<div class="flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-slate-gray text-sm">star</span>
+<span class="text-body-sm text-secondary ml-2">(4 review-uri)</span>
+</div>
+<div class="mt-auto">
+<div class="text-headline-md font-headline-md text-primary mb-4">1.890 RON</div>
+<button class="w-full bg-primary text-white py-4 font-button-text flex items-center justify-center gap-2 hover:bg-true-black transition-colors group/btn">
+<span class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform">shopping_cart</span>
+                                    ADAUGA IN COS
+                                </button>
+</div>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="product-card-hover group bg-white border border-outline-variant flex flex-col">
+<div class="relative bg-surface-container-low aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-contain p-8 group-hover:scale-105 transition-transform duration-500" data-alt="A professional white and blue go-kart for racing enthusiasts. The image uses a technical layout, reminiscent of a high-end car configurator. Clean shadows, sharp focus on the adjustable seat mechanism and the heavy-duty brake handle. The background is a sophisticated off-white gradient that adds depth without distraction." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdk5snkHk3JULVmcQK20RU4zscj7G54EnnXObIhOXHEabjYz0Q7kF6uokY4YKjLJWHoVnU4m4qejMnB26YtNVYwpTe5mRPNb9CN0hVW2El_cx98Xe29nxbKjUi5w4BK_yh8IGMKxBV6kU-daJ6arpGSl7eW7caREtADS3HDwnH36HMa_62SjJFp8SB2CLi71MNrcvdU1A8r2_-vW-JK0Eh0BJng7xW-xr3J1j_UmPGOMbPCyY7tIlD8MMMuxu5pK2Qvbw7K0TI9dk"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<span class="text-label-caps font-label-caps text-slate-gray mb-1">SERIA RACING</span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface mb-2">DINO RACER BF1</h3>
+<div class="flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-body-sm text-secondary ml-2">(21 review-uri)</span>
+</div>
+<div class="mt-auto">
+<div class="text-headline-md font-headline-md text-primary mb-4">2.750 RON</div>
+<button class="w-full bg-primary text-white py-4 font-button-text flex items-center justify-center gap-2 hover:bg-true-black transition-colors group/btn">
+<span class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform">shopping_cart</span>
+                                    ADAUGA IN COS
+                                </button>
+</div>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="product-card-hover group bg-white border border-outline-variant flex flex-col">
+<div class="relative bg-surface-container-low aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-contain p-8 group-hover:scale-105 transition-transform duration-500" data-alt="A two-seater Dino Cars go-kart in military green with industrial black detailing. Shot from a low angle to emphasize its length and power. The studio lighting highlight the tandem seat configuration and the heavy-duty axle. The atmosphere is one of shared adventure and robust engineering durability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeg65PFgB9E98nViCqNTI8ATmZDWiC5siKkwOnShFaQ5wUPqwAdBOr8GRMhmomay-SHay-qXSN4g_fuYu8vtoHD-KH4_uxoHU7qK8ZO5ZqmP6-KdJt-vzZ_OYuocmawo216uCKtTb7FEOJICUUwDjdh1XGHeIrbcb-sXVmVk3IwhF0xyVsJgcGxgU9n_jPw6FRWpvCktTEIcMckUKDLy-IHKVlMJcNq9pHzTd2HwcVAqBxyCkywtEgxvNjZKKdlN2V_74RJbFkx2Y"/>
+<div class="absolute bottom-4 right-4 bg-secondary text-white text-[10px] font-bold px-2 py-1">TANDEM CONFIG</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<span class="text-label-caps font-label-caps text-slate-gray mb-1">SERIA SPECIAL</span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface mb-2">DINO DUO BF1</h3>
+<div class="flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-slate-gray text-sm">star</span>
+<span class="text-body-sm text-secondary ml-2">(6 review-uri)</span>
+</div>
+<div class="mt-auto">
+<div class="text-headline-md font-headline-md text-primary mb-4">3.900 RON</div>
+<button class="w-full bg-primary text-white py-4 font-button-text flex items-center justify-center gap-2 hover:bg-true-black transition-colors group/btn">
+<span class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform">shopping_cart</span>
+                                    ADAUGA IN COS
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-stack-lg flex items-center justify-center space-x-2">
+<button class="w-12 h-12 flex items-center justify-center border border-outline-variant hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 flex items-center justify-center bg-primary text-white font-bold">1</button>
+<button class="w-12 h-12 flex items-center justify-center border border-outline-variant hover:bg-surface-container-low transition-colors">2</button>
+<button class="w-12 h-12 flex items-center justify-center border border-outline-variant hover:bg-surface-container-low transition-colors">3</button>
+<span class="px-4 text-secondary">...</span>
+<button class="w-12 h-12 flex items-center justify-center border border-outline-variant hover:bg-surface-container-low transition-colors">8</button>
+<button class="w-12 h-12 flex items-center justify-center border border-outline-variant hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-lg px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter bg-inverse-surface">
+<div class="flex flex-col space-y-6">
+<div class="text-headline-sm font-headline-sm text-surface-bright">Dino Cars</div>
+<p class="text-body-sm text-surface-variant opacity-80">
+                Lider mondial în producția de karturi cu pedale. Calitate germană, siguranță supremă și distracție pentru toate generațiile.
+            </p>
+<div class="flex space-x-4">
+<a class="w-10 h-10 rounded-full border border-surface-variant flex items-center justify-center text-surface-variant hover:border-primary-fixed hover:text-primary-fixed transition-all" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+</a>
+<a class="w-10 h-10 rounded-full border border-surface-variant flex items-center justify-center text-surface-variant hover:border-primary-fixed hover:text-primary-fixed transition-all" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.332 3.608 1.308.975.975 1.246 2.242 1.308 3.608.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.062 1.366-.332 2.633-1.308 3.608-.975.975-2.242 1.246-3.608 1.308-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.366-.062-2.633-.332-3.608-1.308-.975-.975-1.246-2.242-1.308-3.608-.058-1.266-.07-1.646-.07-4.85s.012-3.584.07-4.85c.062-1.366.332-2.633 1.308-3.608.975-.975 2.242-1.246 3.608-1.308 1.266-.058 1.646-.07 4.85-.07m0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.358-.2 6.78-2.618 6.98-6.98.058-1.281.072-1.689.072-4.948s-.014-3.667-.072-4.947c-.2-4.358-2.618-6.78-6.98-6.98-1.281-.058-1.689-.072-4.948-.072z"></path></svg>
+</a>
+</div>
+</div>
+<div class="flex flex-col space-y-4">
+<h4 class="text-label-caps font-label-caps text-primary-fixed">CLIENTI</h4>
+<ul class="space-y-2">
+<li><a class="text-body-sm text-surface-variant opacity-80 hover:opacity-100 hover:text-primary-fixed transition-all" href="#">Despre Noi</a></li>
+<li><a class="text-body-sm text-surface-variant opacity-80 hover:opacity-100 hover:text-primary-fixed transition-all" href="#">Informatii Livrare</a></li>
+<li><a class="text-body-sm text-surface-variant opacity-80 hover:opacity-100 hover:text-primary-fixed transition-all" href="#">Politica Returnare</a></li>
+<li><a class="text-body-sm text-surface-variant opacity-80 hover:opacity-100 hover:text-primary-fixed transition-all" href="#">Termeni si Conditii</a></li>
+</ul>
+</div>
+<div class="flex flex-col space-y-4">
+<h4 class="text-label-caps font-label-caps text-primary-fixed">SUPORT</h4>
+<ul class="space-y-2">
+<li><a class="text-body-sm text-surface-variant opacity-80 hover:opacity-100 hover:text-primary-fixed transition-all" href="#">Contact</a></li>
+<li><a class="text-body-sm text-surface-variant opacity-80 hover:opacity-100 hover:text-primary-fixed transition-all" href="#">ANPC</a></li>
+<li><a class="text-body-sm text-surface-variant opacity-80 hover:opacity-100 hover:text-primary-fixed transition-all" href="#">Intrebari Frecvente</a></li>
+<li><a class="text-body-sm text-surface-variant opacity-80 hover:opacity-100 hover:text-primary-fixed transition-all" href="#">Service si Reparatii</a></li>
+</ul>
+</div>
+<div class="flex flex-col space-y-4">
+<h4 class="text-label-caps font-label-caps text-primary-fixed">NEWSLETTER</h4>
+<p class="text-body-sm text-surface-variant opacity-80">Abonează-te pentru a primi cele mai noi oferte și lansări de produse.</p>
+<div class="flex">
+<input class="bg-surface-container-highest border-none text-body-sm px-4 py-3 flex-grow focus:ring-2 focus:ring-primary-fixed text-on-surface" placeholder="Emailul tău" type="email"/>
+<button class="bg-primary text-white px-6 font-bold hover:bg-true-black transition-colors">OK</button>
+</div>
+</div>
+<div class="col-span-1 md:col-span-4 mt-stack-lg pt-stack-md border-t border-surface-variant/20">
+<p class="text-label-caps font-label-caps text-surface-variant opacity-60 text-center">
+                Copyright © 2011-2022, Dino-Cars.ro. All rights reserved.
+            </p>
+</div>
+</footer>
+<script>
+        // Micro-interactions
+        document.querySelectorAll('.product-card-hover').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                const btn = card.querySelector('button');
+                if (btn) btn.classList.add('scale-105');
+            });
+            card.addEventListener('mouseleave', () => {
+                const btn = card.querySelector('button');
+                if (btn) btn.classList.remove('scale-105');
+            });
+        });
+
+        // Search Bar Toggle Logic (Placeholder)
+        const searchInput = document.createElement('div');
+        // Simple logic for future expansion
+    </script>
+</body></html>

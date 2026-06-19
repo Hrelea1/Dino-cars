@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+
+<html lang="ro"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact - Dino Cars | Adventurous Reliability</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed": "#410002",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#e8e8ed",
+                    "secondary-fixed": "#dfe2f4",
+                    "on-secondary-container": "#5e6271",
+                    "primary-fixed-dim": "#ffb4ab",
+                    "tertiary": "#a32329",
+                    "on-tertiary-fixed": "#410005",
+                    "surface-tint": "#c00012",
+                    "tertiary-container": "#c53c3f",
+                    "on-background": "#1a1c20",
+                    "error-container": "#ffdad6",
+                    "on-primary-container": "#ffedeb",
+                    "primary-container": "#dd0017",
+                    "on-tertiary-fixed-variant": "#8e111d",
+                    "on-secondary-fixed-variant": "#424655",
+                    "inverse-surface": "#2f3035",
+                    "secondary-fixed-dim": "#c3c6d7",
+                    "on-surface": "#1a1c20",
+                    "off-white": "#F9F9F9",
+                    "primary": "#af0010",
+                    "background": "#f9f9ff",
+                    "on-primary-fixed-variant": "#93000b",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e2e2e8",
+                    "secondary": "#5a5e6d",
+                    "surface-container-highest": "#e2e2e8",
+                    "secondary-container": "#dcdff1",
+                    "tertiary-fixed-dim": "#ffb3af",
+                    "on-tertiary-container": "#ffedec",
+                    "on-error": "#ffffff",
+                    "surface-container-low": "#f3f3f9",
+                    "outline-variant": "#e8bcb7",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "surface-container": "#ededf3",
+                    "surface": "#f9f9ff",
+                    "inverse-primary": "#ffb4ab",
+                    "on-surface-variant": "#5e3f3b",
+                    "surface-bright": "#f9f9ff",
+                    "outline": "#936e6a",
+                    "primary-fixed": "#ffdad6",
+                    "tertiary-fixed": "#ffdad7",
+                    "surface-dim": "#d9d9df",
+                    "on-secondary-fixed": "#171b28",
+                    "slate-gray": "#999999",
+                    "on-error-container": "#93000a",
+                    "inverse-on-surface": "#f0f0f6",
+                    "on-primary": "#ffffff",
+                    "true-black": "#000000"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-lg": "32px",
+                    "stack-sm": "8px",
+                    "margin-mobile": "16px",
+                    "stack-md": "16px",
+                    "gutter": "24px",
+                    "margin-desktop": "48px",
+                    "section-gap": "80px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Montserrat"],
+                    "display-hero": ["Montserrat"],
+                    "body-sm": ["Inter"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "label-caps": ["Montserrat"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Montserrat"],
+                    "headline-sm": ["Montserrat"],
+                    "button-text": ["Montserrat"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "display-hero": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "button-text": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6));
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex flex-col items-center bg-surface px-4 md:px-margin-desktop max-w-container-max mx-auto border-b border-outline-variant dark:border-on-surface-variant shadow-sm">
+<div class="w-full flex items-center justify-between h-20">
+<a class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed" href="/">Dino Cars</a>
+<nav class="hidden lg:flex items-center gap-6">
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors duration-200" href="#">KARTURI</a>
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors duration-200" href="#">TRAMBULINE</a>
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors duration-200" href="#">PIESE SCHIMB</a>
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors duration-200" href="#">OFERTE</a>
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors duration-200" href="#">DEVINO DEALER</a>
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors duration-200" href="#">CATALOG</a>
+<a class="text-label-caps font-label-caps text-primary dark:text-primary-fixed border-b-2 border-primary font-semibold" href="#">CONTACT</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-secondary hover:bg-surface-container-low p-2 rounded-full transition-all">person</button>
+<button class="material-symbols-outlined text-secondary hover:bg-surface-container-low p-2 rounded-full transition-all">shopping_cart</button>
+<button class="lg:hidden material-symbols-outlined text-secondary">menu</button>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[400px] md:h-[500px] w-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0" data-alt="A cinematic, high-speed photograph of a rugged red Dino Cars pedal go-kart racing across a sun-drenched coastal paved path. The lighting is warm and golden, highlighting the precision-engineered metal frame and thick rubber tires. The aesthetic is clean and professional, using high contrast and vibrant tones to evoke a sense of adventurous reliability and high energy." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAgCgNNrCgijmLnWWlb83kTTRKKHDzYktkLr6f6KNyq_bLfxGc3JZYL49vglMsMdr8Hr9GKo8FdFptlM10W-TqmuMLRAhRdwvKla3JLoQfc54kG2AnoCUX_N4aZ0Ej3fFUkICZ2kc2qLJnf_OMERAMG9c80Bxxeqr_3AgqIWGURjo5DFOIU59XXCSljd41lCu8GJK3FkVQzi2xDjU4iVr0kW7c1OQKkXKO18nIdViX-OUl8GsoSMi-kQeWhR4iR-VvtCjbap8x-T-0')">
+<div class="hero-gradient w-full h-full"></div>
+</div>
+<div class="relative z-10 text-center px-4">
+<h1 class="text-headline-lg-mobile md:text-display-hero font-display-hero text-white mb-4">Suntem aici să te ajutăm</h1>
+<p class="text-body-lg text-white/90 max-w-2xl mx-auto font-body-lg">Indiferent dacă ești în căutarea karthului perfect sau ai nevoie de asistență tehnică, echipa Dino Cars este gata să îți ofere suportul necesar.</p>
+</div>
+</section>
+<!-- Main Content Grid -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Contact Info & Socials -->
+<div class="lg:col-span-4 flex flex-col gap-stack-lg">
+<div class="bg-surface-container-lowest p-8 border border-outline-variant rounded-lg flex flex-col gap-6">
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Informații Contact</h2>
+<div class="flex gap-4 items-start">
+<span class="material-symbols-outlined text-primary text-2xl">call</span>
+<div>
+<p class="text-label-caps font-label-caps text-secondary uppercase mb-1">Telefon</p>
+<p class="text-body-lg font-semibold text-on-surface">0753.480.999</p>
+<p class="text-body-sm text-secondary">Luni - Vineri: 09:00 - 18:00</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<span class="material-symbols-outlined text-primary text-2xl">location_on</span>
+<div>
+<p class="text-label-caps font-label-caps text-secondary uppercase mb-1">Showroom Craiova</p>
+<p class="text-body-lg font-semibold text-on-surface">Str. Exemplului Nr. 12</p>
+<p class="text-body-sm text-secondary">Craiova, Jud. Dolj, România</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<span class="material-symbols-outlined text-primary text-2xl">mail</span>
+<div>
+<p class="text-label-caps font-label-caps text-secondary uppercase mb-1">Email</p>
+<p class="text-body-lg font-semibold text-on-surface">contact@dino-cars.ro</p>
+</div>
+</div>
+<div class="pt-6 border-t border-outline-variant">
+<p class="text-label-caps font-label-caps text-secondary uppercase mb-4">Urmărește-ne</p>
+<div class="flex gap-4">
+<a class="w-12 h-12 rounded bg-secondary-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">face_nod</span>
+</a>
+<a class="w-12 h-12 rounded bg-secondary-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</a>
+</div>
+</div>
+</div>
+<!-- FAQ Quick Links -->
+<div class="bg-inverse-surface p-8 rounded-lg text-white">
+<h3 class="text-headline-sm font-headline-sm mb-4">Link-uri Rapide</h3>
+<ul class="flex flex-col gap-4">
+<li>
+<a class="flex items-center justify-between group" href="#">
+<span class="text-body-md font-medium text-surface-variant group-hover:text-white transition-colors">Informații Livrare</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</li>
+<li>
+<a class="flex items-center justify-between group border-t border-white/10 pt-4" href="#">
+<span class="text-body-md font-medium text-surface-variant group-hover:text-white transition-colors">Politica Returnare</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</li>
+<li>
+<a class="flex items-center justify-between group border-t border-white/10 pt-4" href="#">
+<span class="text-body-md font-medium text-surface-variant group-hover:text-white transition-colors">Garanție și Service</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+<!-- Contact Form -->
+<div class="lg:col-span-8">
+<div class="bg-surface-container-lowest p-8 md:p-12 border border-outline-variant rounded-lg">
+<h2 class="text-headline-md font-headline-md text-on-surface mb-2">Trimite-ne un mesaj</h2>
+<p class="text-body-md text-secondary mb-10">Completează formularul de mai jos și un specialist Dino Cars te va contacta în cel mai scurt timp posibil.</p>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="flex flex-col gap-2">
+<label class="text-label-caps font-label-caps text-on-surface-variant uppercase">Nume Complet</label>
+<input class="bg-surface-container-low border-none focus:ring-1 focus:ring-on-background p-4 rounded-lg text-on-surface placeholder:text-slate-gray" placeholder="Ex: Andrei Popescu" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-label-caps font-label-caps text-on-surface-variant uppercase">Adresă Email</label>
+<input class="bg-surface-container-low border-none focus:ring-1 focus:ring-on-background p-4 rounded-lg text-on-surface placeholder:text-slate-gray" placeholder="andrei@exemplu.ro" type="email"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-label-caps font-label-caps text-on-surface-variant uppercase">Telefon</label>
+<input class="bg-surface-container-low border-none focus:ring-1 focus:ring-on-background p-4 rounded-lg text-on-surface placeholder:text-slate-gray" placeholder="07xx xxx xxx" type="tel"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-label-caps font-label-caps text-on-surface-variant uppercase">Subiect</label>
+<select class="bg-surface-container-low border-none focus:ring-1 focus:ring-on-background p-4 rounded-lg text-on-surface">
+<option>Întrebare Generală</option>
+<option>Suport Tehnic</option>
+<option>Informații Comandă</option>
+<option>Deveniți Dealer</option>
+</select>
+</div>
+<div class="md:col-span-2 flex flex-col gap-2">
+<label class="text-label-caps font-label-caps text-on-surface-variant uppercase">Mesajul Tău</label>
+<textarea class="bg-surface-container-low border-none focus:ring-1 focus:ring-on-background p-4 rounded-lg text-on-surface placeholder:text-slate-gray resize-none" placeholder="Cum te putem ajuta?" rows="6"></textarea>
+</div>
+<div class="md:col-span-2">
+<button class="w-full md:w-auto bg-primary text-white font-button-text text-button-text px-10 py-4 rounded-lg hover:bg-primary-container active:scale-95 transition-all shadow-md" type="submit">Trimite Mesajul</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Map Section -->
+<section class="w-full bg-surface-container">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+<div class="flex flex-col md:flex-row items-end justify-between mb-8 gap-4">
+<div>
+<h2 class="text-headline-md font-headline-md text-on-surface">Vizitează-ne Showroom-ul</h2>
+<p class="text-body-md text-secondary">Vino să testezi calitatea germană a karthurilor noastre în Craiova.</p>
+</div>
+<a class="flex items-center gap-2 text-primary font-bold hover:underline" href="https://maps.google.com" target="_blank">
+<span class="material-symbols-outlined">directions</span>
+                        Vezi indicații de orientare
+                    </a>
+</div>
+<div class="relative h-[450px] w-full rounded-xl overflow-hidden border-2 border-outline-variant grayscale hover:grayscale-0 transition-all duration-700">
+<div class="w-full h-full bg-surface-dim flex items-center justify-center" data-location="Craiova, Romania" style="">
+<!-- Map Placeholder Image -->
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A clean, professional minimalist map illustration of Craiova city center, styled for a modern UI. The map features subtle gray tones with Dino Cars' red brand color marking the showroom location. The lighting is neutral and clear, emphasizing a high-trust, corporate aesthetic with generous whitespace around the focal point." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBC1PGEl2F2zXVKCyOyyQJwuPhsHow-C0SrJSlDY6-DEinjqycyEJ6zEOQEas1UD-M-t0rBzh5owvoeF16go68q3wL0UuTOAOiQde5FLANoIasglFCjCHgkZLT4-5zs9PhyQ7bo40Po0FE8qcDvMEDwNuT14gr27LvA--1Zm8nDhVZBseI_nvuu3Duxd1XkFwVxLzokBEkMvqTDRRIaLTQ3acfRQ7USrgcj3ysVIaiTNrbRTQBAwFwpO7C0Eke3HMmNB86Wutlu9ow')"></div>
+<!-- UI Overlay for Map -->
+<div class="absolute bottom-6 left-6 bg-white p-4 rounded-lg shadow-xl max-w-xs border border-outline-variant">
+<h4 class="font-bold text-on-surface">Showroom Principal Dino Cars</h4>
+<p class="text-body-sm text-secondary mt-1">Craiova, Dolj - Deschis zilnic pentru vizionări și teste de drum.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-lg px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter bg-inverse-surface">
+<div class="flex flex-col gap-4">
+<h3 class="text-headline-sm font-headline-sm text-surface-bright">Dino Cars</h3>
+<p class="text-body-sm text-surface-variant opacity-80">Inginerie germană pentru aventuri fără limite. Dino Cars oferă karturi durabile și sigure pentru generații întregi de exploratori.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-label-caps font-label-caps text-surface-bright uppercase">Produse</h4>
+<nav class="flex flex-col gap-2">
+<a class="text-body-sm text-surface-variant opacity-80 hover:opacity-100 hover:text-primary-fixed transition-all" href="#">Karturi Copii</a>
+<a class="text-body-sm text-surface-variant opacity-80 hover:opacity-100 hover:text-primary-fixed transition-all" href="#">Karturi Adulți</a>
+<a class="text-body-sm text-surface-variant opacity-80 hover:opacity-100 hover:text-primary-fixed transition-all" href="#">Trambuline</a>
+<a class="text-body-sm text-surface-variant opacity-80 hover:opacity-100 hover:text-primary-fixed transition-all" href="#">Accesorii</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-label-caps font-label-caps text-surface-bright uppercase">Companie</h4>
+<nav class="flex flex-col gap-2">
+<a class="text-body-sm text-surface-variant opacity-80 hover:opacity-100 hover:text-primary-fixed transition-all" href="#">Despre Noi</a>
+<a class="text-body-sm text-surface-variant opacity-80 hover:opacity-100 hover:text-primary-fixed transition-all" href="#">Informatii Livrare</a>
+<a class="text-body-sm text-surface-variant opacity-80 hover:opacity-100 hover:text-primary-fixed transition-all" href="#">Politica Returnare</a>
+<a class="text-body-sm text-surface-variant opacity-80 hover:opacity-100 hover:text-primary-fixed transition-all" href="#">Termeni si Conditii</a>
+<a class="text-body-sm text-surface-variant opacity-80 hover:opacity-100 hover:text-primary-fixed transition-all" href="#">ANPC</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-label-caps font-label-caps text-surface-bright uppercase">Newsletter</h4>
+<p class="text-body-sm text-surface-variant opacity-80">Abonează-te pentru a primi noutăți și oferte exclusive.</p>
+<div class="flex">
+<input class="bg-surface-container-highest/10 border-none p-3 rounded-l-lg text-white w-full" placeholder="Emailul tău" type="email"/>
+<button class="bg-primary p-3 rounded-r-lg material-symbols-outlined text-white">send</button>
+</div>
+</div>
+<div class="md:col-span-4 pt-8 mt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-body-sm text-surface-variant opacity-80 text-center md:text-left">Copyright © 2011-2022, Dino-Cars.ro. All rights reserved.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-surface-variant opacity-50">payments</span>
+<span class="material-symbols-outlined text-surface-variant opacity-50">local_shipping</span>
+<span class="material-symbols-outlined text-surface-variant opacity-50">verified_user</span>
+</div>
+</div>
+</footer>
+<script>
+        // Simple form interaction
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button');
+            const originalText = btn.innerText;
+            btn.innerText = 'Se trimite...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                btn.innerText = 'Mesaj Trimis!';
+                btn.classList.replace('bg-primary', 'bg-green-600');
+                this.reset();
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                    btn.classList.replace('bg-green-600', 'bg-primary');
+                    btn.disabled = false;
+                }, 3000);
+            }, 1500);
+        });
+    </script>
+</body></html>

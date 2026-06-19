@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="ro">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dino Cars | Karturi cu pedale și trambuline premium</title>
+<meta name="description" content="Dino Cars România - Distribuitor oficial de karturi cu pedale și trambuline premium, fabricate în Germania. Transport gratuit, 30 zile retur."/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "inverse-on-surface": "#f0f0f6",
+          "surface-bright": "#f9f9ff",
+          "primary": "#af0010",
+          "secondary-fixed": "#dfe2f4",
+          "surface-container": "#ededf3",
+          "on-primary-container": "#ffedeb",
+          "background": "#f9f9ff",
+          "surface-tint": "#c00012",
+          "on-surface-variant": "#5e3f3b",
+          "on-primary-fixed": "#410002",
+          "on-secondary-fixed": "#171b28",
+          "surface-dim": "#d9d9df",
+          "primary-fixed": "#ffdad6",
+          "surface": "#f9f9ff",
+          "secondary": "#5a5e6d",
+          "outline": "#936e6a",
+          "secondary-container": "#dcdff1",
+          "slate-gray": "#999999",
+          "on-error-container": "#93000a",
+          "error": "#ba1a1a",
+          "inverse-primary": "#ffb4ab",
+          "on-secondary-container": "#5e6271",
+          "on-error": "#ffffff",
+          "true-black": "#000000",
+          "primary-fixed-dim": "#ffb4ab",
+          "surface-variant": "#e2e2e8",
+          "tertiary-fixed-dim": "#ffb3af",
+          "surface-container-highest": "#e2e2e8",
+          "tertiary-fixed": "#ffdad7",
+          "inverse-surface": "#2f3035",
+          "on-secondary-fixed-variant": "#424655",
+          "secondary-fixed-dim": "#c3c6d7",
+          "tertiary-container": "#c53c3f",
+          "error-container": "#ffdad6",
+          "on-tertiary-fixed": "#410005",
+          "surface-container-low": "#f3f3f9",
+          "on-secondary": "#ffffff",
+          "on-background": "#1a1c20",
+          "on-tertiary": "#ffffff",
+          "tertiary": "#a32329",
+          "on-tertiary-container": "#ffedec",
+          "surface-container-high": "#e8e8ed",
+          "on-primary-fixed-variant": "#93000b",
+          "on-primary": "#ffffff",
+          "on-tertiary-fixed-variant": "#8e111d",
+          "surface-container-lowest": "#ffffff",
+          "off-white": "#F9F9F9",
+          "outline-variant": "#e8bcb7",
+          "on-surface": "#1a1c20",
+          "primary-container": "#dd0017"
+        },
+        borderRadius: {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        spacing: {
+          "stack-md": "16px",
+          "stack-lg": "32px",
+          "margin-mobile": "16px",
+          "stack-sm": "8px",
+          "container-max": "1280px",
+          "gutter": "24px",
+          "margin-desktop": "48px",
+          "section-gap": "80px"
+        },
+        fontFamily: {
+          "label-caps": ["Montserrat"],
+          "body-md": ["Inter"],
+          "headline-lg": ["Montserrat"],
+          "display-hero": ["Montserrat"],
+          "headline-md": ["Montserrat"],
+          "button-text": ["Montserrat"],
+          "headline-sm": ["Montserrat"],
+          "headline-lg-mobile": ["Montserrat"],
+          "body-lg": ["Inter"],
+          "body-sm": ["Inter"]
+        },
+        fontSize: {
+          "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+          "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+          "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+          "display-hero": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+          "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+          "button-text": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+          "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+          "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+          "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+          "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+        }
+      },
+    },
+  }
+</script>
+<style>
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  .text-shadow-premium {
+    text-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  }
+  .rugged-clip {
+    clip-path: polygon(0 0, 100% 0, 95% 100%, 0% 100%);
+  }
+  @keyframes subtle-zoom {
+    from { transform: scale(1); }
+    to { transform: scale(1.05); }
+  }
+  .hero-zoom {
+    animation: subtle-zoom 20s infinite alternate ease-in-out;
+  }
+  .nav-link-active {
+    color: #af0010;
+    border-bottom: 2px solid #af0010;
+  }
+  .mobile-menu {
+    display: none;
+  }
+  .mobile-menu.open {
+    display: flex;
+  }
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate-fadeInUp {
+    animation: fadeInUp 0.7s ease both;
+  }
+</style>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+
+<!-- Top Navigation Bar -->
+<header id="main-header" class="fixed top-0 left-0 w-full z-50 bg-surface border-b border-outline-variant shadow-sm transition-shadow duration-300">
+  <div class="max-w-container-max mx-auto px-4 md:px-margin-desktop">
+    <div class="w-full flex items-center justify-between py-stack-sm">
+      <!-- Logo -->
+      <a class="flex-shrink-0" href="index.html">
+        <img alt="Dino Cars Logo" class="h-14 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLup5e4AI18Cw2E-p-os6EdnslkaSMRfpiP7hKvbini6aSGGtkko6YBS3rd89tU24TGelbow4LVSoq-tKUBwuKdvPCmn4BUkIVf2oH8J3v29dOQ0-sHJtr6mGuFhv4CP1k43bObcNFC7HxJMLXaiNRAPUM9Ik7CnO7cWibyzuUhGLqqLeFPKF1Fj-RZfg8V6BBA26dxu6yqN9Yn7QJKGYjGAqEQrbd8hvBPJDr6hrzb2b8guBtwP8nL3Z5M"/>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center space-x-gutter">
+        <a class="nav-link-active text-label-caps font-label-caps font-semibold py-2" href="index.html">HOME</a>
+        <div class="group relative py-2">
+          <a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors duration-200" href="karturi.html">KARTURI</a>
+          <div class="absolute top-full left-0 hidden group-hover:block bg-surface-container-low shadow-xl p-4 min-w-[200px] border border-outline-variant z-50">
+            <ul class="space-y-2">
+              <li><a class="text-body-sm hover:text-primary" href="karturi.html">Classics</a></li>
+              <li><a class="text-body-sm hover:text-primary" href="karturi.html">Editions</a></li>
+              <li><a class="text-body-sm hover:text-primary" href="karturi.html">Kids</a></li>
+              <li><a class="text-body-sm hover:text-primary" href="karturi.html">Tracks</a></li>
+              <li><a class="text-body-sm hover:text-primary" href="karturi.html">Stylez</a></li>
+              <li><a class="text-body-sm hover:text-primary" href="karturi.html">Pro Line</a></li>
+            </ul>
+          </div>
+        </div>
+        <a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors duration-200" href="karturi.html">TRAMBULINE</a>
+        <a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors duration-200" href="karturi.html">PIESE SCHIMB</a>
+        <a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors duration-200" href="karturi.html">OFERTE</a>
+        <a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors duration-200" href="contact.html">CONTACT</a>
+      </nav>
+
+      <!-- Utility Icons -->
+      <div class="flex items-center space-x-stack-md">
+        <button class="material-symbols-outlined text-on-surface hover:bg-surface-container-low p-2 rounded-full transition-colors">person</button>
+        <a href="cos.html" class="relative material-symbols-outlined text-on-surface hover:bg-surface-container-low p-2 rounded-full transition-colors">
+          shopping_cart
+          <span class="absolute top-0 right-0 bg-primary text-white text-[10px] w-4 h-4 flex items-center justify-center rounded-full">2</span>
+        </a>
+        <button id="mobile-menu-btn" class="md:hidden material-symbols-outlined text-on-surface">menu</button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu md:hidden flex-col border-t border-outline-variant py-4 space-y-3">
+      <a class="text-label-caps font-label-caps text-primary px-4 py-2" href="index.html">HOME</a>
+      <a class="text-label-caps font-label-caps text-secondary px-4 py-2" href="karturi.html">KARTURI</a>
+      <a class="text-label-caps font-label-caps text-secondary px-4 py-2" href="karturi.html">TRAMBULINE</a>
+      <a class="text-label-caps font-label-caps text-secondary px-4 py-2" href="karturi.html">PIESE SCHIMB</a>
+      <a class="text-label-caps font-label-caps text-secondary px-4 py-2" href="karturi.html">OFERTE</a>
+      <a class="text-label-caps font-label-caps text-secondary px-4 py-2" href="contact.html">CONTACT</a>
+    </div>
+  </div>
+</header>
+
+<main class="pt-[72px]">
+
+  <!-- Hero Section -->
+  <section class="relative h-[88vh] min-h-[560px] w-full overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <div class="w-full h-full hero-zoom bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida/AP1WRLsVuMfA1nUGSa9ijuD6kv4afJfxDzjLKjv56M3-gXypAj56QrxMTigqPbhDMummP6UYUMt2oYielHFIaGRiebsXOLGFgn6dX8xLZaTp_iEA0a6MehehTn9Wr9bMte0l-WM5K63usJk34OE2_vDTrOd62utwwbfI61q63axvpsaeweN9vhKp9w51YB-3RNhdVv-ruz4RT76FloxPS29OYTaIWEe3X0XQo3GomVs40gPvZoz_refQOwg3oeg')"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent"></div>
+    </div>
+    <div class="relative z-10 h-full max-w-container-max mx-auto px-4 md:px-margin-desktop flex flex-col justify-center items-start">
+      <span class="inline-block bg-primary text-white px-stack-sm py-1 font-label-caps text-label-caps mb-stack-md rugged-clip animate-fadeInUp">MADE IN GERMANY</span>
+      <h1 class="text-4xl md:text-display-hero font-display-hero text-white max-w-2xl text-shadow-premium uppercase leading-tight animate-fadeInUp" style="animation-delay:0.1s">
+        AVENTURA ÎNCEPE AICI.
+      </h1>
+      <p class="text-body-lg font-body-lg text-white/90 max-w-xl mt-stack-md animate-fadeInUp" style="animation-delay:0.2s">
+        Karturi cu pedale și trambuline de calitate premium, fabricate în Germania. Rezistență extremă pentru distracție fără limite.
+      </p>
+      <div class="mt-stack-lg flex flex-wrap gap-4 animate-fadeInUp" style="animation-delay:0.3s">
+        <a class="bg-primary text-white px-stack-lg py-4 font-button-text text-button-text hover:bg-primary-container transition-all active:scale-95" href="karturi.html">EXPLOREAZĂ CATALOGUL</a>
+        <a class="border-2 border-white text-white px-stack-lg py-4 font-button-text text-button-text hover:bg-white hover:text-black transition-all" href="contact.html">CONTACTEAZĂ-NE</a>
+      </div>
+    </div>
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 text-white/60">
+      <span class="text-label-caps font-label-caps">SCROLL</span>
+      <span class="material-symbols-outlined animate-bounce">keyboard_arrow_down</span>
+    </div>
+  </section>
+
+  <!-- Trust Signals Bar -->
+  <section class="bg-inverse-surface py-stack-md">
+    <div class="max-w-container-max mx-auto px-4 md:px-margin-desktop grid grid-cols-2 md:grid-cols-4 gap-gutter text-white">
+      <div class="flex items-center space-x-4">
+        <span class="material-symbols-outlined text-primary-fixed text-4xl">local_shipping</span>
+        <div>
+          <p class="font-label-caps text-label-caps uppercase">Transport Gratuit</p>
+          <p class="text-body-sm opacity-70">La comenzi &gt; 300 lei</p>
+        </div>
+      </div>
+      <div class="flex items-center space-x-4">
+        <span class="material-symbols-outlined text-primary-fixed text-4xl">assignment_return</span>
+        <div>
+          <p class="font-label-caps text-label-caps uppercase">30 zile retur</p>
+          <p class="text-body-sm opacity-70">Garanția satisfacției</p>
+        </div>
+      </div>
+      <div class="flex items-center space-x-4">
+        <span class="material-symbols-outlined text-primary-fixed text-4xl">verified</span>
+        <div>
+          <p class="font-label-caps text-label-caps uppercase">German Engineering</p>
+          <p class="text-body-sm opacity-70">Produse Premium</p>
+        </div>
+      </div>
+      <div class="flex items-center space-x-4">
+        <span class="material-symbols-outlined text-primary-fixed text-4xl">support_agent</span>
+        <div>
+          <p class="font-label-caps text-label-caps uppercase">Suport Tehnic</p>
+          <p class="text-body-sm opacity-70">0753.480.999</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Categories (Bento Style) -->
+  <section class="py-section-gap max-w-container-max mx-auto px-4 md:px-margin-desktop">
+    <div class="flex flex-col md:flex-row justify-between items-end mb-stack-lg">
+      <div>
+        <h2 class="text-headline-lg font-headline-lg uppercase">Categorii Principale</h2>
+        <div class="w-16 h-1 bg-primary mt-2"></div>
+      </div>
+      <a class="text-primary font-label-caps text-label-caps flex items-center hover:underline mt-4 md:mt-0" href="karturi.html">
+        VEZI TOATE CATEGORIILE <span class="material-symbols-outlined ml-1">arrow_forward</span>
+      </a>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter h-auto md:h-[600px]">
+      <!-- Main Category -->
+      <div class="md:col-span-8 relative group overflow-hidden bg-surface-container cursor-pointer">
+        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors z-10"></div>
+        <div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAtoizIcq29xgaNH7btu2GCBCLVDrcuX0_IYGTeGMS6hx-hZ-RhRn9M8Ttsao3FB7LX4VQ1ZhPTHxe8KVpSpTHDsKTIaQiIvgr1Q3lDS9Jma82z9A3SPYLfyVUSqqpSDOTelxyQI703sV2mxKc-eolqM0CqLlhE4M-AVGr2xme80rDdWjjvr5DGKkWvY9aL2ij2j6Ud3eJkZwOjLT2apqg-oyo82Xkfh7-IYrK_LjKSHJ8posJs3SYJrTeQSWADQ7o0hh8LQCJiLek')"></div>
+        <div class="absolute bottom-0 left-0 p-stack-lg z-20 text-white">
+          <h3 class="text-headline-md font-headline-md uppercase mb-2">Karturi cu pedale</h3>
+          <p class="text-body-md mb-stack-md opacity-90 max-w-md">De la modele pentru copii până la karturi de competiție Pro Line.</p>
+          <a href="karturi.html" class="inline-block bg-white text-black px-stack-md py-2 font-button-text text-button-text hover:bg-primary hover:text-white transition-all">VEZI COLECȚIA</a>
+        </div>
+      </div>
+      <div class="md:col-span-4 grid grid-rows-2 gap-gutter">
+        <!-- Sub Cat 1 -->
+        <div class="relative group overflow-hidden bg-surface-container cursor-pointer">
+          <div class="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition-colors z-10"></div>
+          <div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA2U_4ogog6LEeZ6-PK1CFwdy9YmgV_AHLfGr7lgTDXJaw9VhnmJawZ9bDKvDqhP-sj73-LMQXoTI8MKtQCDUhR9iPJfIn71WAyIQ9iqPPm8nh9XaH-ioWhT-JmLECrfJvY9oj9KNWjJ0KGP2oubbX2kWZHP4SnJnyY_EVae8Tt3VmI4W9hEF3zniui3p-Xcg2jlLSl7ju2qeLElnk9RDdiRU0hzhx1v0ur16YyC5N1s1bd2Z--GraubrR2TJ5WL_-UWr9i6HQ7kdw')"></div>
+          <div class="absolute bottom-0 left-0 p-stack-md z-20 text-white">
+            <h3 class="text-headline-sm font-headline-sm uppercase">Trambuline</h3>
+            <a href="karturi.html" class="mt-2 inline-block text-white border-b border-white font-label-caps text-label-caps hover:text-primary hover:border-primary transition-all">EXPLOREAZĂ</a>
+          </div>
+        </div>
+        <!-- Sub Cat 2 -->
+        <div class="relative group overflow-hidden bg-surface-container cursor-pointer">
+          <div class="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition-colors z-10"></div>
+          <div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDkoI1Z0RZNlcifRapgT0U8t511tcn6qjOviHgpwIMdWGcF5AOrpFvyVWIG3hKEEewNyNDBKlY-Ie-TGDrXih1Zosf6sd-EkRKbgIAUTEhV2pulJD1QWmZ0bC8_r1K5zMQtJS897HV8nJCrCq5Lud5MZUiRQFsLcZ02TrNneywTY3Cr6S7te1B3bsrpNOlbc98fRizzJnzZLqbDCCg_HHltOlCDMPnRhP49tocoAGZqdxk7WK7Qmd2zCaemsRGLK_ucKZ8OLt6RDBc')"></div>
+          <div class="absolute bottom-0 left-0 p-stack-md z-20 text-white">
+            <h3 class="text-headline-sm font-headline-sm uppercase">Piese Schimb</h3>
+            <a href="karturi.html" class="mt-2 inline-block text-white border-b border-white font-label-caps text-label-caps hover:text-primary hover:border-primary transition-all">VEZI PIESELE</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Grid – Featured -->
+  <section class="bg-off-white py-section-gap" id="featured">
+    <div class="max-w-container-max mx-auto px-4 md:px-margin-desktop">
+      <div class="text-center mb-stack-lg">
+        <h2 class="text-headline-lg font-headline-lg uppercase">Produse Recomandate</h2>
+        <div class="w-16 h-1 bg-primary mt-2 mx-auto"></div>
+        <p class="text-body-md text-secondary mt-4">Cele mai populare alegeri pentru aventurierii noștri</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+
+        <!-- Card 1 -->
+        <div class="bg-white border border-outline-variant hover:shadow-xl transition-all group hover:-translate-y-1 duration-300">
+          <div class="relative overflow-hidden aspect-square mb-4">
+            <div class="absolute top-2 left-2 z-10 bg-primary text-white text-[10px] px-2 py-1 font-bold">BEST SELLER</div>
+            <img alt="Kart Stylez BF1" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLuKlGARQZ6tQTknjJ7Db_O97wwAy2JNdV1sxw8v5I0V1UfdRdzNrbalInVmQMB9ILkgWo9fF1CoD_GdIDC-WVmmq58DzFhBwcvSe5l3OnzR_IdVhIuN_3L5eRT8AzebHe5VGACNHS4T28ihu1I9k-Ga_8wLwveS3QTs7fAC1c4P984_Nm4HIr_iZoXFJ7Loo4cMxE6oZPo0M488t54LHZRIhJ9x7RduSVr6ikY39JTDa9ZQIW-7W5Uvt0E"/>
+          </div>
+          <div class="p-4">
+            <p class="text-label-caps font-label-caps text-secondary mb-1">STYLEZ SERIES</p>
+            <h3 class="text-body-md font-semibold h-12 overflow-hidden mb-2">Kart cu pedale Stylez BF1 - Cadru Negru</h3>
+            <p class="text-headline-sm font-headline-sm text-primary">3.295,00 Lei</p>
+            <div class="mt-4 flex space-x-2">
+              <a href="produs.html" class="flex-1 bg-primary text-white py-2 font-button-text text-button-text hover:bg-on-background transition-colors flex items-center justify-center">
+                <span class="material-symbols-outlined mr-2">shopping_cart</span> ADAUGĂ
+              </a>
+              <button class="p-2 border border-outline-variant hover:bg-surface-container transition-colors">
+                <span class="material-symbols-outlined">favorite</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white border border-outline-variant hover:shadow-xl transition-all group hover:-translate-y-1 duration-300">
+          <div class="relative overflow-hidden aspect-square mb-4">
+            <div class="absolute top-2 left-2 z-10 bg-true-black text-white text-[10px] px-2 py-1 font-bold">NOU</div>
+            <img alt="Dino Black Bee BF1" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRqJAXShcZeZTBVkpjSZ8YmksuuDsYYDzMhNgtRxTN0m7C_waM-ZqaMW4kZ9Pw71FEgMCGTjoCd51OZUV7ovHODraztiSHYqRf5B1LVdoK7h2WHk8EWzjemIriKSLj1qi3jiCJVt5YvUS74320yftr6ZzBfxfrOpY0yC9PR08_6hVIVGgPv25wPFSnBnzhVqmutFCQyG4fx21bW-dPNHzdJ6B50iFqZTlZ99kgvH91oTGCAVrkUbprMibthsHfcl15K5oZLIuoK7A"/>
+          </div>
+          <div class="p-4">
+            <p class="text-label-caps font-label-caps text-secondary mb-1">CLASSICS</p>
+            <h3 class="text-body-md font-semibold h-12 overflow-hidden mb-2">Ediția Dino-Cars Black Bee BF1</h3>
+            <p class="text-headline-sm font-headline-sm text-primary">3.320,00 Lei</p>
+            <div class="mt-4 flex space-x-2">
+              <a href="produs.html" class="flex-1 bg-primary text-white py-2 font-button-text text-button-text hover:bg-on-background transition-colors flex items-center justify-center">
+                <span class="material-symbols-outlined mr-2">shopping_cart</span> ADAUGĂ
+              </a>
+              <button class="p-2 border border-outline-variant hover:bg-surface-container transition-colors">
+                <span class="material-symbols-outlined">favorite</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white border border-outline-variant hover:shadow-xl transition-all group hover:-translate-y-1 duration-300">
+          <div class="relative overflow-hidden aspect-square mb-4">
+            <img alt="Kart Speedy Fendt BF1" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCutHzUrJWY8xVSGSfIvgWFwVD8mPKo38XUBDskvFzB1WofRwn4KfvXGR7OXLW-NoYnjNF05CTFw8QD46V64s5-f2zmX3gCwbWK_TtFcL15TBSwbafF7UBf65EYSNZICql5ikVl65-7-CLPiddLIQK4uRJq-JIst_w4nyPvpzf5K1UJxKZJlTMvCkdKLdeSqod1eQLW0kPD5jxQtRBvFHJ7CkqlZng7CYJceDsR8YVqMUtFWafkMQheOKGF1krZaGvByab3i8TUh3I"/>
+          </div>
+          <div class="p-4">
+            <p class="text-label-caps font-label-caps text-secondary mb-1">KIDS SERIES</p>
+            <h3 class="text-body-md font-semibold h-12 overflow-hidden mb-2">Kart Speedy Fendt BF1 2.0</h3>
+            <p class="text-headline-sm font-headline-sm text-primary">2.245,00 Lei</p>
+            <div class="mt-4 flex space-x-2">
+              <a href="produs.html" class="flex-1 bg-primary text-white py-2 font-button-text text-button-text hover:bg-on-background transition-colors flex items-center justify-center">
+                <span class="material-symbols-outlined mr-2">shopping_cart</span> ADAUGĂ
+              </a>
+              <button class="p-2 border border-outline-variant hover:bg-surface-container transition-colors">
+                <span class="material-symbols-outlined">favorite</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-white border border-outline-variant hover:shadow-xl transition-all group hover:-translate-y-1 duration-300">
+          <div class="relative overflow-hidden aspect-square mb-4">
+            <div class="absolute top-2 left-2 z-10 bg-primary text-white text-[10px] px-2 py-1 font-bold">-15%</div>
+            <img alt="Janta otel" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-o2d21PEddmSJvspOMHa_tIseRV3Fx6aXKoe857oLjqIbuTdp6Qhe9EIeKnq_ufQ0Ux-0rmVnL5hq4tFpkDIj_cgM2T_ROcpS2uMq2HeJDTenNGSiCxE4G8tKvTC4MHryIv0uJ_foEP2wCTc4x7PYeHIAFFp7ZzlMZRbu80PvnM_eks4F9dgxDoi3S-TKdctooU5aSEewHG_MJFKCU2zMtPnhVzWEmY9w38iqWoJ9zY3pXd5Ua2PI9t_1n-SZG39UV4JaJp7sDXk"/>
+          </div>
+          <div class="p-4">
+            <p class="text-label-caps font-label-caps text-secondary mb-1">ACCESORII</p>
+            <h3 class="text-body-md font-semibold h-12 overflow-hidden mb-2">Jantă 8 inch oțel pentru furcă (crom)</h3>
+            <div class="flex items-baseline gap-2 mb-0">
+              <p class="text-headline-sm font-headline-sm text-primary">249,99 Lei</p>
+              <p class="text-body-sm text-secondary line-through">290,00 Lei</p>
+            </div>
+            <div class="mt-4 flex space-x-2">
+              <a href="produs.html" class="flex-1 bg-primary text-white py-2 font-button-text text-button-text hover:bg-on-background transition-colors flex items-center justify-center">
+                <span class="material-symbols-outlined mr-2">shopping_cart</span> ADAUGĂ
+              </a>
+              <button class="p-2 border border-outline-variant hover:bg-surface-container transition-colors">
+                <span class="material-symbols-outlined">favorite</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="text-center mt-stack-lg">
+        <a href="karturi.html" class="inline-flex items-center gap-2 border-2 border-true-black text-true-black px-stack-lg py-3 font-button-text text-button-text hover:bg-true-black hover:text-white transition-all">
+          VEZI TOATE PRODUSELE <span class="material-symbols-outlined">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Brand Strip -->
+  <section class="py-section-gap bg-inverse-surface text-white">
+    <div class="max-w-container-max mx-auto px-4 md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-section-gap items-center">
+      <div>
+        <span class="text-label-caps font-label-caps text-primary-fixed tracking-widest mb-4 inline-block">DESPRE NOI</span>
+        <h2 class="text-headline-lg font-headline-lg uppercase mb-stack-md">Inginerie germană pentru aventuri de neuitat</h2>
+        <p class="text-body-lg opacity-80 mb-stack-lg">Dino Cars România este distribuitorul oficial al celor mai performante karturi cu pedale din lume. Fiecare produs este proiectat cu precizie germană și testat pentru siguranță maximă, indiferent de vârstă.</p>
+        <div class="grid grid-cols-3 gap-gutter">
+          <div>
+            <p class="text-3xl font-black text-primary-fixed">15+</p>
+            <p class="text-body-sm opacity-70 mt-1">Ani de experiență</p>
+          </div>
+          <div>
+            <p class="text-3xl font-black text-primary-fixed">50k+</p>
+            <p class="text-body-sm opacity-70 mt-1">Clienți mulțumiți</p>
+          </div>
+          <div>
+            <p class="text-3xl font-black text-primary-fixed">100%</p>
+            <p class="text-body-sm opacity-70 mt-1">Calitate germană</p>
+          </div>
+        </div>
+      </div>
+      <div class="relative aspect-video overflow-hidden rounded-xl">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkDE0awjF63l8DCu-nEnZYoCgCygPegDVFlY_fKYR9SFzWTGjo6jaOj-Jhe4Vk-DOqI_6oALlSQcij6AgN1FJUTxuu2nm4ih-mIEWkuOgBygVc9yMsZJ1bInhHUDZPrsw9XwXinu2PRZuLJwq_RuWnMwpTIsPt6CqUFE0FyVln0sZeR1Uhb0hwo6-qD3LV_uR5xq2xcb2niT_8FrjEcvmSUepxUJHDOKAtWS2AZJNdT8CXxiZJprbiPuC9cicZTdCecvd3sE4bdt0" alt="Dino Cars in actiune" class="w-full h-full object-cover"/>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end p-6">
+          <a href="karturi.html" class="inline-flex items-center gap-2 bg-primary text-white px-6 py-3 font-button-text hover:bg-primary-container transition-all">
+            <span class="material-symbols-outlined">play_circle</span> VEZI VIDEO
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-section-gap">
+    <div class="max-w-container-max mx-auto px-4 md:px-margin-desktop">
+      <div class="text-center mb-stack-lg">
+        <h2 class="text-headline-lg font-headline-lg uppercase">Ce Spun Clienții Noștri</h2>
+        <div class="w-16 h-1 bg-primary mt-2 mx-auto"></div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+        <div class="bg-white border border-outline-variant p-8">
+          <div class="flex text-primary mb-4">
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="text-body-lg italic mb-6">"Fiul meu adoră kartul! Calitatea este absolut excepțională, se vede că e fabricat în Germania. Livrarea a fost rapidă."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-primary font-bold">A</div>
+            <div>
+              <p class="font-semibold text-body-md">Andrei M.</p>
+              <p class="text-body-sm text-secondary">București</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white border border-outline-variant p-8">
+          <div class="flex text-primary mb-4">
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="text-body-lg italic mb-6">"Trambulina este solidă și sigură, copiii se distrează de minune. Suportul tehnic a fost prompt și profesional."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-primary font-bold">M</div>
+            <div>
+              <p class="font-semibold text-body-md">Maria P.</p>
+              <p class="text-body-sm text-secondary">Cluj-Napoca</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white border border-outline-variant p-8">
+          <div class="flex text-primary mb-4">
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-slate-gray">star</span>
+          </div>
+          <p class="text-body-lg italic mb-6">"Recomand cu toată inima. Kartul Stylez BF1 este de top, îl folosim de 2 ani și nu am avut nicio problemă."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-primary font-bold">I</div>
+            <div>
+              <p class="font-semibold text-body-md">Ion T.</p>
+              <p class="text-body-sm text-secondary">Timișoara</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter & Social CTA -->
+  <section class="py-section-gap bg-off-white">
+    <div class="max-w-container-max mx-auto px-4 md:px-margin-desktop flex flex-col md:flex-row items-center gap-stack-lg">
+      <div class="w-full md:w-1/2 bg-on-background p-stack-lg text-white rugged-clip">
+        <h3 class="text-headline-md font-headline-md mb-4">RĂMÂI ÎN CURSĂ</h3>
+        <p class="text-body-md opacity-80 mb-stack-lg">Abonează-te la newsletter-ul Dino Cars pentru oferte exclusive și noutăți din lumea kartingului.</p>
+        <form class="flex gap-2" onsubmit="handleNewsletter(event)">
+          <input id="newsletter-email" class="flex-1 bg-white/10 border-none text-white focus:ring-primary h-12 px-4 placeholder:text-white/50" placeholder="Adresa Email" type="email"/>
+          <button class="bg-primary hover:bg-primary-container text-white px-8 h-12 font-button-text transition-colors" type="submit">ABONEAZĂ-MĂ</button>
+        </form>
+        <p id="newsletter-msg" class="text-body-sm mt-2 text-primary-fixed opacity-0 transition-opacity">Mulțumim! Ai fost abonat cu succes.</p>
+      </div>
+      <div class="w-full md:w-1/2 flex justify-center gap-stack-lg">
+        <a class="flex flex-col items-center group" href="https://www.facebook.com/dinocarsro" target="_blank">
+          <div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center group-hover:bg-primary transition-all">
+            <span class="material-symbols-outlined text-on-surface group-hover:text-white text-3xl">face_nod</span>
+          </div>
+          <span class="mt-2 font-label-caps text-label-caps">FACEBOOK</span>
+        </a>
+        <a class="flex flex-col items-center group" href="#" target="_blank">
+          <div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center group-hover:bg-primary transition-all">
+            <span class="material-symbols-outlined text-on-surface group-hover:text-white text-3xl">smart_display</span>
+          </div>
+          <span class="mt-2 font-label-caps text-label-caps">YOUTUBE</span>
+        </a>
+        <a class="flex flex-col items-center group" href="contact.html">
+          <div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center group-hover:bg-primary transition-all">
+            <span class="material-symbols-outlined text-on-surface group-hover:text-white text-3xl">call</span>
+          </div>
+          <span class="mt-2 font-label-caps text-label-caps">CONTACT</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-inverse-surface text-white pt-section-gap pb-stack-lg">
+  <div class="max-w-container-max mx-auto px-4 md:px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter">
+    <!-- Brand Info -->
+    <div class="col-span-1">
+      <p class="text-headline-sm font-headline-sm text-surface-bright mb-stack-md font-black">DINO CARS</p>
+      <p class="text-body-sm opacity-70 mb-stack-md">
+        Dino Cars România este partenerul tău pentru distracție activă. Distribuim cele mai rezistente karturi cu pedale din lume, fabricate cu mândrie în Germania.
+      </p>
+      <div class="flex space-x-3">
+        <span class="text-xs font-bold text-surface-variant opacity-60">VISA</span>
+        <span class="text-xs font-bold text-surface-variant opacity-60">MASTERCARD</span>
+        <span class="text-xs font-bold text-surface-variant opacity-60">PAYPAL</span>
+      </div>
+    </div>
+    <!-- Informatii Links -->
+    <div>
+      <h4 class="text-label-caps font-label-caps mb-stack-md text-surface-bright">INFORMAȚII</h4>
+      <ul class="space-y-3">
+        <li><a class="text-body-sm text-surface-variant hover:text-primary-fixed transition-all" href="#">Despre Noi</a></li>
+        <li><a class="text-body-sm text-surface-variant hover:text-primary-fixed transition-all" href="#">Informații Livrare</a></li>
+        <li><a class="text-body-sm text-surface-variant hover:text-primary-fixed transition-all" href="#">Politica Returnare</a></li>
+        <li><a class="text-body-sm text-surface-variant hover:text-primary-fixed transition-all" href="#">Termeni și Condiții</a></li>
+        <li><a class="text-body-sm text-surface-variant hover:text-primary-fixed transition-all" href="#">Suport Tehnic</a></li>
+      </ul>
+    </div>
+    <!-- Client Support -->
+    <div>
+      <h4 class="text-label-caps font-label-caps mb-stack-md text-surface-bright">CONSUMATORI</h4>
+      <ul class="space-y-3">
+        <li><a class="text-body-sm text-surface-variant hover:text-primary-fixed transition-all" href="contact.html">Contact</a></li>
+        <li><a class="text-body-sm text-surface-variant hover:text-primary-fixed transition-all" href="#">Formular Retur</a></li>
+        <li><a class="text-body-sm text-surface-variant hover:text-primary-fixed transition-all" href="#">Istoric comenzi</a></li>
+        <li><a class="text-body-sm text-surface-variant hover:text-primary-fixed transition-all" href="#">ANPC</a></li>
+        <li><a class="text-body-sm text-surface-variant hover:text-primary-fixed transition-all" href="#">Utilizare cookie</a></li>
+      </ul>
+    </div>
+    <!-- Contact & Social -->
+    <div>
+      <h4 class="text-label-caps font-label-caps mb-stack-md text-surface-bright">SHOWROOM & CONTACT</h4>
+      <p class="text-body-sm text-surface-variant mb-2">Centura Nord, Str. Bariera Vâlcii nr. 215</p>
+      <p class="text-body-sm text-surface-variant mb-4">Craiova - Romania</p>
+      <div class="flex items-center space-x-2 text-primary-fixed mb-4">
+        <span class="material-symbols-outlined">call</span>
+        <a class="font-bold text-headline-sm" href="tel:0753480999">0753 480 999</a>
+      </div>
+      <div class="flex gap-3">
+        <a href="https://www.facebook.com/dinocarsro" target="_blank" class="w-10 h-10 rounded-full border border-surface-variant flex items-center justify-center hover:border-primary hover:text-primary transition-all">
+          <span class="material-symbols-outlined text-sm">face_nod</span>
+        </a>
+        <a href="#" class="w-10 h-10 rounded-full border border-surface-variant flex items-center justify-center hover:border-primary hover:text-primary transition-all">
+          <span class="material-symbols-outlined text-sm">smart_display</span>
+        </a>
+      </div>
+    </div>
+  </div>
+  <!-- Bottom Footer -->
+  <div class="max-w-container-max mx-auto px-4 md:px-margin-desktop mt-section-gap pt-stack-md border-t border-white/10 flex flex-col md:flex-row justify-between items-center opacity-60">
+    <p class="text-body-sm">Copyright © 2011-2024, Dino-Cars.ro, ERELKA srl. CUI: RO28329861</p>
+    <p class="text-body-sm mt-2 md:mt-0 uppercase font-label-caps tracking-widest">Designed for adventure</p>
+  </div>
+</footer>
+
+<!-- FAB for Back to Top -->
+<button id="back-to-top" class="fixed bottom-8 right-8 bg-primary text-white p-4 rounded-full shadow-lg hover:scale-110 transition-all z-40 opacity-0 pointer-events-none" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+  <span class="material-symbols-outlined">arrow_upward</span>
+</button>
+
+<script>
+  // Mobile menu toggle
+  document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+    const menu = document.getElementById('mobile-menu');
+    menu.classList.toggle('open');
+  });
+
+  // Scroll effects
+  window.addEventListener('scroll', () => {
+    const header = document.getElementById('main-header');
+    const backToTop = document.getElementById('back-to-top');
+    if (window.scrollY > 10) {
+      header.classList.add('shadow-md');
+      header.classList.remove('shadow-sm');
+    } else {
+      header.classList.remove('shadow-md');
+      header.classList.add('shadow-sm');
+    }
+    if (window.scrollY > 400) {
+      backToTop.classList.remove('opacity-0', 'pointer-events-none');
+      backToTop.classList.add('opacity-100');
+    } else {
+      backToTop.classList.add('opacity-0', 'pointer-events-none');
+      backToTop.classList.remove('opacity-100');
+    }
+  });
+
+  // Newsletter
+  function handleNewsletter(e) {
+    e.preventDefault();
+    const msg = document.getElementById('newsletter-msg');
+    msg.style.opacity = '1';
+    setTimeout(() => { msg.style.opacity = '0'; }, 4000);
+  }
+</script>
+
+<!-- Demo Notice Modal -->
+<div id="demo-modal" class="fixed inset-0 z-[9999] flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm transition-opacity duration-300 opacity-0 pointer-events-none">
+  <div class="bg-white max-w-md w-full rounded-xl shadow-2xl overflow-hidden transform scale-95 opacity-0 transition-all duration-300 ease-out" id="demo-modal-card">
+    <div class="h-2 bg-primary"></div>
+    <div class="p-8 text-center flex flex-col items-center">
+      <div class="w-16 h-16 rounded-full flex items-center justify-center mb-6" style="background-color: rgba(175, 0, 16, 0.1);">
+        <span class="material-symbols-outlined text-4xl text-primary" style="font-variation-settings: 'FILL' 1;">info</span>
+      </div>
+      <h2 class="text-headline-sm font-headline-sm text-on-surface uppercase tracking-wide mb-4">Website Demo</h2>
+      <p class="text-body-md text-secondary font-body-md mb-8 leading-relaxed">
+        Acest website este o <strong class="text-on-surface font-semibold">demonstrație</strong> furnizată de <strong class="text-on-surface font-semibold">David Hrelea</strong>. Această pagină nu este pregătită pentru uz comercial.
+      </p>
+      <button id="close-demo-modal" class="w-full bg-primary text-white font-button-text text-button-text py-4 rounded-lg hover:bg-primary-container active:scale-95 transition-all shadow-md">
+        Am înțeles
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const modal = document.getElementById('demo-modal');
+    const card = document.getElementById('demo-modal-card');
+    const closeBtn = document.getElementById('close-demo-modal');
+    
+    let dismissed = false;
+    try {
+      dismissed = sessionStorage.getItem('demo-popup-dismissed');
+    } catch (e) {
+      // Storage access error (e.g. strict private mode or iframes)
+    }
+    
+    if (!dismissed) {
+      modal.classList.remove('opacity-0', 'pointer-events-none');
+      modal.classList.add('opacity-100');
+      setTimeout(() => {
+        card.classList.remove('scale-95', 'opacity-0');
+        card.classList.add('scale-100', 'opacity-100');
+      }, 50);
+    }
+    
+    closeBtn.addEventListener('click', function() {
+      card.classList.remove('scale-100', 'opacity-100');
+      card.classList.add('scale-95', 'opacity-0');
+      modal.classList.remove('opacity-100');
+      modal.classList.add('opacity-0');
+      setTimeout(() => {
+        modal.classList.add('pointer-events-none');
+        try {
+          sessionStorage.setItem('demo-popup-dismissed', 'true');
+        } catch (e) {
+          // Ignore storage access error
+        }
+      }, 300);
+    });
+  });
+</script>
+</body>
+</html>

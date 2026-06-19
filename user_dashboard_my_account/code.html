@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html lang="ro"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contul Meu | Dino Cars</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#410002",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#e8e8ed",
+                        "secondary-fixed": "#dfe2f4",
+                        "on-secondary-container": "#5e6271",
+                        "primary-fixed-dim": "#ffb4ab",
+                        "tertiary": "#a32329",
+                        "on-tertiary-fixed": "#410005",
+                        "surface-tint": "#c00012",
+                        "tertiary-container": "#c53c3f",
+                        "on-background": "#1a1c20",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#ffedeb",
+                        "primary-container": "#dd0017",
+                        "on-tertiary-fixed-variant": "#8e111d",
+                        "on-secondary-fixed-variant": "#424655",
+                        "inverse-surface": "#2f3035",
+                        "secondary-fixed-dim": "#c3c6d7",
+                        "on-surface": "#1a1c20",
+                        "off-white": "#F9F9F9",
+                        "primary": "#af0010",
+                        "background": "#f9f9ff",
+                        "on-primary-fixed-variant": "#93000b",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e2e2e8",
+                        "secondary": "#5a5e6d",
+                        "surface-container-highest": "#e2e2e8",
+                        "secondary-container": "#dcdff1",
+                        "tertiary-fixed-dim": "#ffb3af",
+                        "on-tertiary-container": "#ffedec",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f3f3f9",
+                        "outline-variant": "#e8bcb7",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#ededf3",
+                        "surface": "#f9f9ff",
+                        "inverse-primary": "#ffb4ab",
+                        "on-surface-variant": "#5e3f3b",
+                        "surface-bright": "#f9f9ff",
+                        "outline": "#936e6a",
+                        "primary-fixed": "#ffdad6",
+                        "tertiary-fixed": "#ffdad7",
+                        "surface-dim": "#d9d9df",
+                        "on-secondary-fixed": "#171b28",
+                        "slate-gray": "#999999",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f0f0f6",
+                        "on-primary": "#ffffff",
+                        "true-black": "#000000"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "stack-lg": "32px",
+                        "stack-sm": "8px",
+                        "margin-mobile": "16px",
+                        "stack-md": "16px",
+                        "gutter": "24px",
+                        "margin-desktop": "48px",
+                        "section-gap": "80px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Montserrat"],
+                        "display-hero": ["Montserrat"],
+                        "body-sm": ["Inter"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "label-caps": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Montserrat"],
+                        "headline-sm": ["Montserrat"],
+                        "button-text": ["Montserrat"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "display-hero": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "button-text": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f9f9ff; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .active-nav-border { position: relative; }
+        .active-nav-border::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 4px;
+            height: 100%;
+            background-color: #af0010;
+        }
+    </style>
+</head>
+<body class="text-on-surface">
+<!-- Top Navigation Anchor -->
+<header class="fixed top-0 left-0 w-full z-50 flex flex-col items-center bg-surface px-4 md:px-margin-desktop max-w-container-max mx-auto border-b border-outline-variant shadow-sm h-16 justify-center">
+<div class="w-full flex items-center justify-between">
+<div class="text-headline-md font-headline-md font-bold text-primary">Dino Cars</div>
+<div class="hidden md:flex space-x-gutter">
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors" href="#">KARTURI</a>
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors" href="#">TRAMBULINE</a>
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors" href="#">PIESE SCHIMB</a>
+<a class="text-label-caps font-label-caps text-secondary hover:text-primary transition-colors" href="#">OFERTE</a>
+</div>
+<div class="flex items-center gap-stack-md">
+<button class="material-symbols-outlined text-secondary hover:text-primary transition-colors">person</button>
+<button class="material-symbols-outlined text-secondary hover:text-primary transition-colors">shopping_cart</button>
+<button class="md:hidden material-symbols-outlined text-secondary">menu</button>
+</div>
+</div>
+</header>
+<div class="max-w-container-max mx-auto pt-24 pb-section-gap px-4 md:px-margin-desktop flex flex-col md:flex-row gap-gutter">
+<!-- Sidebar Navigation -->
+<aside class="w-full md:w-64 flex-shrink-0">
+<nav class="bg-surface-container-lowest rounded-lg border border-surface-container-high p-stack-sm sticky top-24">
+<div class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-4 py-3 bg-surface-container-low text-primary active-nav-border font-semibold transition-all" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-body-md">Overview</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-secondary hover:bg-surface-container-low transition-all" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="text-body-md">My Orders</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-secondary hover:bg-surface-container-low transition-all" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="text-body-md">Wishlist</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-secondary hover:bg-surface-container-low transition-all" href="#">
+<span class="material-symbols-outlined">location_on</span>
+<span class="text-body-md">Addresses</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-secondary hover:bg-surface-container-low transition-all" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-body-md">Settings</span>
+</a>
+</div>
+<div class="mt-stack-lg px-4 pb-4">
+<button class="flex items-center gap-3 text-error font-semibold opacity-80 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined">logout</span>
+<span class="text-body-md">Log out</span>
+</button>
+</div>
+</nav>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1">
+<!-- Welcome Section & Stats -->
+<section class="mb-stack-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-stack-md mb-stack-lg">
+<div>
+<h1 class="text-headline-lg font-headline-lg text-on-surface mb-2">Salut, Andrei!</h1>
+<p class="text-body-md text-secondary">Bine ai revenit în universul Dino Cars. Comanda ta #4429 este pe drum.</p>
+</div>
+<div class="bg-surface-container-highest rounded-lg px-6 py-4 flex items-center gap-4">
+<div class="h-10 w-10 bg-primary-container text-on-primary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">stars</span>
+</div>
+<div>
+<p class="text-label-caps font-label-caps text-secondary-container text-on-secondary-container">DINOPREMIUM POINTS</p>
+<p class="text-headline-sm font-headline-sm text-primary">1,240 Puncte</p>
+</div>
+</div>
+</div>
+<!-- Stats Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-stack-md">
+<div class="bg-surface-container-lowest border border-surface-container-high p-6 rounded-lg">
+<span class="material-symbols-outlined text-primary mb-2">local_shipping</span>
+<p class="text-body-sm text-secondary">Total Comenzi</p>
+<p class="text-headline-md font-headline-md">12</p>
+</div>
+<div class="bg-surface-container-lowest border border-surface-container-high p-6 rounded-lg">
+<span class="material-symbols-outlined text-primary mb-2">verified_user</span>
+<p class="text-body-sm text-secondary">Garanții Active</p>
+<p class="text-headline-md font-headline-md">3</p>
+</div>
+<div class="bg-surface-container-lowest border border-surface-container-high p-6 rounded-lg">
+<span class="material-symbols-outlined text-primary mb-2">confirmation_number</span>
+<p class="text-body-sm text-secondary">Vouchere</p>
+<p class="text-headline-md font-headline-md">2</p>
+</div>
+</div>
+</section>
+<!-- Main Layout Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<!-- Recent Orders (Bento Style 2/3) -->
+<div class="lg:col-span-2 space-y-stack-md">
+<div class="flex items-center justify-between mb-2">
+<h2 class="text-headline-sm font-headline-sm">Comenzi Recente</h2>
+<a class="text-button-text font-button-text text-primary flex items-center gap-1 hover:underline" href="#">
+                            Vezi tot <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- Order Card 1 -->
+<div class="bg-surface-container-lowest border border-surface-container-high p-4 rounded-lg flex flex-col sm:flex-row gap-4 hover:shadow-sm transition-shadow group">
+<div class="w-full sm:w-24 h-24 bg-surface-container-low rounded-lg overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="A professional studio photograph of a premium red Dino Cars pedal go-kart with rugged off-road tires. The lighting is crisp and dramatic, highlighting the high-quality powder-coated steel frame and engineering precision. The style is clean, modern, and high-contrast, set against a minimalist light gray background to emphasize the vehicle's bold red color and durable build." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9GkoSvmgC3D0kMANaxuNXl0XrlQC1gW2-AuQ1Fbf8nPmaNPV1tG4clFTsOTm_fvSEoa3uZiqLyvdn1k0zjrRGRAcEZeLaOWw31QB1fJlYALcei6rPbjDOKw999jeV5Y8zdR9ItYsRRnXQy18Ssfxlvg6Gc91mnaf0UviUlzUoLlE7mk7MQivLcfLFLc36D7LMnXu39nQdWdVm83VpVEANuBjPhN7aX03TTb5bbEK1lbKR7EcyE98ywdDkYvkGA734ZBIPMIvuAUg"/>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<div>
+<p class="text-label-caps font-label-caps text-secondary mb-1">#4429 • 15 MAI 2023</p>
+<h3 class="text-body-lg font-semibold text-on-surface">Dino Cars Sport Red Edition</h3>
+</div>
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-label-caps font-label-caps rounded-full">ÎN CURS DE LIVRARE</span>
+</div>
+<div class="flex justify-between items-end mt-2">
+<p class="text-headline-sm font-headline-sm text-primary">2.450 RON</p>
+<button class="text-button-text font-button-text px-4 py-2 border border-outline text-secondary hover:bg-surface-container-low transition-all">Detalii</button>
+</div>
+</div>
+</div>
+<!-- Order Card 2 -->
+<div class="bg-surface-container-lowest border border-surface-container-high p-4 rounded-lg flex flex-col sm:flex-row gap-4 hover:shadow-sm transition-shadow group">
+<div class="w-full sm:w-24 h-24 bg-surface-container-low rounded-lg overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="A sleek, high-end black go-kart designed for speed and durability, captured in a clean product catalog style. The vehicle features yellow accents and precision-engineered mechanical details visible through the chassis. The background is a stark, clean white with soft, professional shadows, evoking a sense of reliability and German engineering excellence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfHuNzwKtKjF6syHVNjnxe0VxhR7xlHSVvm0t-0sBqD5hJRfebOpdJOjDyIdbAphzyh6pbu-N9fICgvufR93_yA-BKtaT-hHtMjYxCegxiyigT0M2ceApP1dcDPiaDBh1ViejqOweoEkwxThDkZxQEa26So6w0hN76oJM6SevZeHx2IdF-sl0SbBdlj5-z7WzsHJWq2JvzuR2XXTVynfSMKrUwGzYV-uPxIfKpb08hRzHoNKKY0vSh1iKHc_dHShPhpobHDJjQqAg"/>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<div>
+<p class="text-label-caps font-label-caps text-secondary mb-1">#4391 • 02 APR 2023</p>
+<h3 class="text-body-lg font-semibold text-on-surface">Dino Cars Phantom Black</h3>
+</div>
+<span class="px-3 py-1 bg-surface-container-high text-secondary text-label-caps font-label-caps rounded-full">LIVRAT</span>
+</div>
+<div class="flex justify-between items-end mt-2">
+<p class="text-headline-sm font-headline-sm text-primary">3.100 RON</p>
+<button class="text-button-text font-button-text px-4 py-2 border border-outline text-secondary hover:bg-surface-container-low transition-all">Detalii</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column (Bento Style 1/3) -->
+<div class="space-y-stack-md">
+<!-- Profile Completion Card -->
+<div class="bg-inverse-surface p-6 rounded-lg text-surface-bright relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="text-headline-sm font-headline-sm mb-2">Profil 75% complet</h3>
+<p class="text-body-sm opacity-80 mb-6">Completează adresa de livrare pentru a primi un voucher de 5% reducere.</p>
+<div class="w-full bg-on-secondary-fixed-variant h-2 rounded-full mb-6">
+<div class="bg-primary-container h-full w-3/4 rounded-full"></div>
+</div>
+<button class="w-full bg-primary py-3 text-button-text font-button-text hover:bg-on-tertiary-fixed-variant transition-colors">Completează Profilul</button>
+</div>
+<!-- Background Graphic -->
+<div class="absolute -right-8 -bottom-8 opacity-10">
+<span class="material-symbols-outlined" style="font-size: 120px;">account_circle</span>
+</div>
+</div>
+<!-- Warranty Check -->
+<div class="bg-surface-container-lowest border border-surface-container-high p-6 rounded-lg">
+<h3 class="text-label-caps font-label-caps text-secondary mb-4">GARANȚIE PRODUSE</h3>
+<div class="space-y-4">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<div class="flex-1">
+<p class="text-body-sm font-semibold">Sport Red Edition</p>
+<p class="text-label-caps text-slate-gray">Expiră în 24 luni</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<div class="flex-1">
+<p class="text-body-sm font-semibold">Phantom Black</p>
+<p class="text-label-caps text-slate-gray">Expiră în 18 luni</p>
+</div>
+</div>
+</div>
+<button class="w-full mt-6 text-label-caps font-label-caps text-secondary border border-outline-variant py-2 hover:bg-surface-container-low transition-all">EXTINDE GARANȚIA</button>
+</div>
+<!-- Promo Card -->
+<div class="rounded-lg overflow-hidden bg-surface-container-low border border-surface-container-high group cursor-pointer">
+<div class="h-32 bg-surface-variant relative overflow-hidden">
+<img class="w-full h-full object-cover opacity-80 group-hover:scale-110 transition-transform duration-500" data-alt="A detailed macro shot of a go-kart's mechanical parts including the chain drive and precision-welded steel frame. The image has a professional automotive photography feel with cool tones and sharp highlights on the metallic surfaces. The aesthetic is rugged yet sophisticated, illustrating the durability and performance of German engineering." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyle5_vKm29Vbfu5LFJs9sOkIF05VHx8JqhgU5pS7mZLVopn3zZtLVPqBwtDtvYETnOk0-YDz4snodmXB5NiSOXCu5I1CoPZMGwDxg9jO3y2H0Nup2ZDy1NHcSBSs5W-heQ5TjgN0qdv8WozuBubH-2vSYhy1uugCyEzTmgi99YC899rWR_0Tm7m_5iif0TdRhOiWZiO28MUEocKSiwNOsm9uxOKpQma8VxXpWtqriKoIv2nBn6NXmegfFqcXv5b4gmycA_RbvX-0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-true-black/60 to-transparent"></div>
+<p class="absolute bottom-3 left-4 text-surface-bright font-bold">ACCESORII NOI</p>
+</div>
+<div class="p-4">
+<p class="text-body-sm text-on-surface-variant">Descoperă noua gamă de remorci și accesorii pentru karturi.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Footer Anchor -->
+<footer class="w-full py-stack-lg px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter bg-inverse-surface text-surface-variant">
+<div class="flex flex-col gap-4">
+<div class="text-headline-sm font-headline-sm text-surface-bright">Dino Cars</div>
+<p class="text-body-sm opacity-80">Rugged reliability and German engineering since 1994.</p>
+</div>
+<div>
+<h4 class="text-label-caps font-label-caps text-surface-bright mb-4">COMPANIE</h4>
+<div class="flex flex-col gap-2">
+<a class="text-body-sm hover:text-primary-fixed transition-all" href="#">Despre Noi</a>
+<a class="text-body-sm hover:text-primary-fixed transition-all" href="#">Contact</a>
+<a class="text-body-sm hover:text-primary-fixed transition-all" href="#">ANPC</a>
+</div>
+</div>
+<div>
+<h4 class="text-label-caps font-label-caps text-surface-bright mb-4">SUPORT</h4>
+<div class="flex flex-col gap-2">
+<a class="text-body-sm hover:text-primary-fixed transition-all" href="#">Informatii Livrare</a>
+<a class="text-body-sm hover:text-primary-fixed transition-all" href="#">Politica Returnare</a>
+<a class="text-body-sm hover:text-primary-fixed transition-all" href="#">Termeni si Conditii</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-label-caps font-label-caps text-surface-bright mb-2">ABONEAZĂ-TE</h4>
+<div class="flex">
+<input class="bg-on-secondary-fixed-variant border-none text-surface-bright px-4 py-2 w-full focus:ring-1 focus:ring-primary" placeholder="Emailul tău" type="email"/>
+<button class="bg-primary px-4 py-2 text-surface-bright material-symbols-outlined">send</button>
+</div>
+</div>
+<div class="md:col-span-4 pt-stack-lg border-t border-on-secondary-fixed-variant text-center opacity-60">
+<p class="text-body-sm">Copyright © 2011-2022, Dino-Cars.ro. All rights reserved.</p>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for active state tracking
+        document.querySelectorAll('aside nav a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                document.querySelectorAll('aside nav a').forEach(l => {
+                    l.classList.remove('bg-surface-container-low', 'text-primary', 'active-nav-border', 'font-semibold');
+                    l.classList.add('text-secondary');
+                });
+                this.classList.add('bg-surface-container-low', 'text-primary', 'active-nav-border', 'font-semibold');
+                this.classList.remove('text-secondary');
+            });
+        });
+    </script>
+</body></html>
